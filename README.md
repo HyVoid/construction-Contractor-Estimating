@@ -1,6 +1,6 @@
 
 # Construction Job Costing Excel Template & Contractor Estimating Spreadsheet (Lead-to-Profit CRM System)
-<img width="2880" height="1228" alt="image" src="https://github.com/user-attachments/assets/9ddabd3f-ffc4-4a6c-937f-fbbc3c2c2e8a" />
+<img width="2880" height="1428" alt="image" src="https://github.com/user-attachments/assets/5c299a89-204b-4cde-a4a2-1851375b573c" />
 
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
