@@ -34,13 +34,6 @@ Most small-to-medium contractors lose money not because of bad craftsmanship, bu
 
 *Note: This tool is a lightweight operational and financial decision-support system—not a bloated accounting ERP, payroll processor, or enterprise procurement suite.*
 
-## Spreadsheet Preview
-
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
-
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/11SgOzJ9AbEpm-k-HwzQkvadHOMhK77PG/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
 
 ---
 
