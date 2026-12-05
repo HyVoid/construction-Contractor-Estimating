@@ -1,219 +1,194 @@
-# Construction Job Costing Excel Template & Contractor Estimating Spreadsheet (Lead-to-Profit CRM System)
+# Construction Job Costing Excel Template & Contractor Estimating Spreadsheet (Lead-to-Profit System)
 
 <img width="2880" height="1228" alt="image" src="https://github.com/user-attachments/assets/9ddabd3f-ffc4-4a6c-937f-fbbc3c2c2e8a" />
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Free%20Web%20App%20%2B%20Excel%20Download-green.svg)
-![Tool Type](https://img.shields.io/badge/Tool%20Type-Construction%20Job%20Costing%20%26%20Quote%20Builder-orange.svg)
+![Platform](https://img.shields.io/badge/Platform-Free%20Web%20App%20%2B%20Excel%20%2F%20Google%20Sheets-green.svg)
+![Tool Type](https://img.shields.io/badge/Tool%20Type-Construction%20Job%20Costing%20%26%20Estimating-orange.svg)
 
-**You don't need a $500/month construction ERP—or an accounting degree—to know whether your jobs actually make money.**
+A clean, structured **Construction Job Costing & Contractor Estimating System** designed for general contractors, remodelers, specialty trade businesses, and solo operators who want reliable job-level financial clarity without maintaining a complex enterprise ERP.
 
-Most small contractors are stuck between two frustrating choices: duct-taping five disconnected spreadsheets together (and finding out too late that a job lost money), or paying thousands a year for bloated enterprise software built for 100-person companies.
+Built around a single **Unified `Job_ID`**, the core workbook connects the everyday project lifecycle in one place: **Sales Leads -> Standardized Quotes -> Approved Budget Baseline -> Field Labor & Materials -> Actual vs. Estimated Variance -> Net Profit -> Customer History (LTV)**.
 
-This all-in-one **Construction Job Costing Excel Template**, **Contractor Estimating Spreadsheet**, and **Lead-to-Profit CRM System** sits cleanly in the middle. Built around a single **Unified `Job_ID`**, it turns expert operational logic into a plug-and-play Excel workbook you can run in 60 seconds—connecting **Sales Leads -> Standardized Quotes -> Approved Budget Baseline -> Field Labor & Materials -> Live Job Cost Variance -> True Net Profit -> Customer Lifetime Value (LTV).**
+---
 
-> 🌐 **Try the Core Math Free (Browser Calculator, No Signup):** [Launch Interactive Contractor Estimating & Job Costing Web App](https://hyvoid.github.io/construction-job-costing-excel-template/)  
-> 👀 **Inspect the Full Structure First:** [Preview the Spreadsheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/11SgOzJ9AbEpm-k-HwzQkvadHOMhK77PG/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)  
-> 📥 **Get the Ready-to-Run Offline Excel System:** [Download the Full Unlocked Excel Template (One-Time Purchase · Actively Maintained · 30-Day Money-Back Guarantee)](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)  
-> 📖 **New to Job Costing Math?** [Read the 4 Hidden Profit Leaks & Why Scattered Spreadsheets Fail](#the-business-logic--methodology)
+## How to Access This Tool (Free Core Access & Store Options)
+
+This project is shared to make practical, industry-standard job costing logic accessible to everyday business owners in a straightforward format.
+
+1. **Free Online Web Calculator (No Signup):**  
+   Test the core estimating, overhead, and margin math directly in your browser:  
+   [Open the Interactive Contractor Estimating & Job Costing Web App](https://hyvoid.github.io/construction-job-costing-excel-template/)
+2. **Offline Microsoft Excel Workbook & Optional Modules (Store):**  
+   If you prefer an immediate download of the unlocked offline Excel file (`.xlsx`)—or would like to include the optional workflow modules listed below—you are welcome to pick it up directly from our store:  
+   [Visit Theseus Workshop Store (Instant Download · Actively Maintained · 30-Day Refund Policy)](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)
+3. **Free Downloadable Google Sheets Version (If Purchasing Is Inconvenient):**  
+   If purchasing from the store is not convenient for you, this core tool is still freely available for your everyday use. Simply leave your **email address** and the **repository name** (`construction-job-costing-excel-template`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a **free downloadable Google Sheets link within 24 hours**.  
+   *(Compatibility note: The native `.xlsx` file uses modern Excel dynamic-array functions such as `MAP`, `LAMBDA`, and `XLOOKUP` for Microsoft 365 / Excel 2021+. Google Sheets handles a few dynamic formulas differently, so we share an adapted link upon request rather than a raw preview.)*
 
 ---
 
 <a id="the-business-logic--methodology"></a>
-## Why Busy Contractors Still Lose Money (The Business Logic Most Beginners Miss)
+## The Industry Logic Behind This Tool: 4 Common Blind Spots in Job Costing
 
-Many skilled tradespeople work 60+ hours a week, stay booked out for months, and still wonder at year-end why the bank account barely grew.
+In small and mid-sized contracting businesses, cash tightness rarely comes from a lack of skill on site. More often, it comes from quotes, timesheets, material receipts, and client records sitting in separate files. When those numbers are not connected, four structural blind spots tend to appear:
 
-When a busy contracting business struggles to keep cash, **it is rarely a craftsmanship problem—it is a disconnected-workflow problem.** Because quotes, field timesheets, supply receipts, and customer history live in separate places, four predictable blind spots quietly drain **10% to 25% of your net profit**:
+### 1. Confusing Markup With Gross Margin
+* **The Math:** Adding a **20% markup** to your cost produces a **16.67% profit margin**, not a 20% margin. If your business overhead is 15%, a 20% markup leaves only **1.67% net margin** before any unexpected delay occurs.
+* **How the Workbook Handles It:** `Quote_Builder` uses **Gross Margin Reverse Calculation** (`Total Estimated Cost / (1 - Target Margin %)`), so your intended margin is calculated accurately before sales tax is added.
 
-### Blind Spot 1: The "Markup vs. Margin" Pricing Trap
-* **The Real-World Math:** Adding a **20% markup** to your costs does **not** give you a **20% profit margin**—it only gives you a **16.67% margin**. If your overhead is 15%, a 20% markup leaves you with just **1.67% net profit** before a single unexpected delay or extra trip to the supply house.
-* **How the System Protects You:** Instead of rough markups, `Quote_Builder` uses true **Gross Margin Reverse Calculation** (`Total Estimated Cost / (1 - Target Margin %)`), mathematically protecting your target profit before taxes are added.
+### 2. Leaving Overhead Out of Individual Jobs
+* **The Math:** Pricing jobs solely on direct materials and field wages leaves fixed business costs—vehicle fuel, insurance, tools, software, and admin time—unrecovered.
+* **How the Workbook Handles It:** Both `Quote_Builder` (estimating) and `Job_Cost_Engine` (actual costing) reference the same global **Overhead Allocation Rate** in `Settings`, ensuring every job carries its proportional share of overhead.
 
-### Blind Spot 2: The Invisible Overhead Leak
-* **The Real-World Math:** If you only quote direct materials and crew wages, you are paying for truck fuel, liability insurance, tool wear, phone plans, and office admin out of your own pocket.
-* **How the System Protects You:** Both `Quote_Builder` (during estimating) and `Job_Cost_Engine` (during execution) automatically apply your global **Overhead Allocation Rate** from `Settings`, so every job pays its fair share of running the business.
+### 3. Checking Costs Only After the Job Closes
+* **The Math:** When estimates stay in one document and field labor or supply receipts are tallied weeks later, cost drift is only discovered after the work is finished and the chance to adjust is gone.
+* **How the Workbook Handles It:** Each approved project is assigned a permanent `Job_ID` that preserves the original cost baseline. As field hours (`Labor_Log`) and materials (`Material_Usage`) are entered, `Job_Cost_Engine` compares actual spending against the original estimate and flags variances that exceed your chosen threshold.
 
-### Blind Spot 3: The "Rearview Mirror" Delay (No Estimate-to-Actual Feedback Loop)
-* **The Real-World Math:** If quotes sit in one file, crew hours sit on paper timesheets, and material receipts live in a glovebox until tax season, **100% of your chance to fix a cost overrun is already gone.** Worse, your actual costs never feed back to improve your next estimate.
-* **How the System Protects You:** Every approved contract receives a permanent `Job_ID` that locks in the original bid baseline. As field hours (`Labor_Log`) and materials (`Material_Usage`) are recorded, `Job_Cost_Engine` compares live spending against your estimate and triggers **automatic Cost Overrun Alerts** while you can still intervene.
+### 4. Judging Repeat Clients by Revenue Instead of Net Profit
+* **The Math:** A repeat client generating **$100,000** in revenue at a **4% net margin** (`$4,000` profit) requires far more crew capacity and working capital than a **$25,000** client at a **25% margin** (`$6,250` profit).
+* **How the Workbook Handles It:** `Customer_History` groups completed jobs by client to summarize total revenue, cumulative net profit, and average margin.
 
-### Blind Spot 4: The "Busy Repeat Client" Illusion
-* **The Real-World Math:** A repeat client giving you **$100,000** in work at a **4% net margin** (`$4,000` profit) ties up your crew and cash flow while putting less money in your pocket than a **$25,000** client at a **25% margin** (`$6,250` profit).
-* **How the System Protects You:** `Customer_History` replaces gut feelings with hard numbers—showing total jobs, real net profit, and average margin per client so you know exactly who deserves priority next season.
+### Why Putting These Factors Together Manually Is Tricky
+The underlying formulas are straightforward, but keeping them consistent across active projects requires several moving parts to stay aligned at once:
+1. Separating **tax-inclusive contract totals** from **tax-exclusive revenue** before computing margin.
+2. Maintaining one shared price book (`Material_DB` and `Labor_Rates`) so quotes and actual cost logs use consistent rates.
+3. Keeping the **approved estimate baseline locked** once work starts rather than overwriting it mid-project.
+4. Applying the exact same **overhead rate** to both estimates and actuals.
+5. Allowing new rows of leads, hours, and material entries to calculate automatically without manual formula dragging.
 
----
-
-### Why Knowing the Formula Isn't Enough: The Multi-Factor Execution Trap
-
-Here is the honest truth most free templates gloss over: **understanding job costing theory takes 5 minutes; keeping all the moving parts accurate across live projects is where DIY spreadsheets break down.**
-
-The hard part of running a contracting business isn't writing an Excel formula—**it is connecting the business logic across the entire project lifecycle without letting one missed variable corrupt your profit:**
-
-1. **Tax-inclusive quotes** must convert cleanly to **tax-exclusive revenue** before calculating margin (otherwise sales tax creates fake "profit").
-2. **Shared price books (`Material_DB` & `Labor_Rates`)** must sit in one place—so when lumber or crew rates change, every new quote and cost record updates consistently instead of relying on memory or different estimators guessing different numbers.
-3. **Approved bid baselines** must stay locked once work begins—if you overwrite your estimate sheet mid-job, you erase your budget-vs.-actual benchmark.
-4. **Overhead percentages** must stay identical across both upfront quotes and actual field costs—otherwise you are comparing apples to oranges.
-5. **Every new row** of leads, timesheets, or material draws must auto-calculate without forcing you to drag formulas or debug broken `#REF!` errors at 10 PM.
-
-> **Real-World Reality Check (From Our Built-In Example):**  
-> A contractor signs a **$113,000** tax-inclusive contract (`$100,000` pre-tax revenue) expecting a healthy **15.3% margin (`$15,300` profit)**. During execution, materials creep up by `$5,000`, labor slips by `$5,000`, and allocated overhead rises by `$1,000`. On paper, the job still looks "profitable"—**until `Job_Cost_Engine` reveals your actual margin collapsed from 15.3% to 4.3% (`$4,300` profit) with a 12.99% cost overrun.** Without a connected baseline, you wouldn't notice that `$11,000` leak until weeks after the final check cleared.
-
-**You shouldn't have to become an Excel programmer—or spend thousands a year on enterprise ERP—just to run your jobs with pro-level clarity.**
+> **Worked Example (Included in the Workbook):**  
+> A contractor signs a **$113,000** tax-inclusive contract (`$100,000` pre-tax revenue) with an estimated total cost of `$84,700` (**15.30% projected margin / `$15,300` profit**). During execution, materials rise by `$5,000`, labor increases by `$5,000`, and allocated overhead rises by `$1,000`. The job still finishes positive on paper (`$4,300`), yet actual margin dropped to **4.30%**—a **12.99% cost overrun (`$11,000` variance)**. Keeping the original baseline beside live actuals makes this shift visible while corrective action is still possible.
 
 ---
 
-## Built Around One Job Lifecycle (Enter Data Once, Reuse Everywhere)
+## Complete Product Architecture: Core System + Optional Paid Modules
 
-You don't need *more* spreadsheets—you need **one connected workflow** where every job gets its own "ID card" (`Job_ID`). Enter your numbers once at the source, and let the workbook handle the cross-sheet math, cost rollups, and management reporting automatically:
+The system is intentionally kept lightweight and modular. You can use the **12-sheet Core System** on its own for full Lead-to-Profit tracking, and optionally add any of the **5 Paid Extension Modules** if your contracting workflow requires client-ready PDF quotes, change orders, subcontractor tracking, milestone billing, or discount sensitivity checks.
+
+### Part 1: Core Lead-to-Profit System (12 Connected Sheets)
+
+Enter source records once; downstream calculations, cost rollups, and summaries update automatically through `Job_ID`:
 
 ```text
-MASTER PRICE BOOK (Update Once -> Powers Everything)
-Settings (Tax / Overhead / Target Margin / Overrun Alert) + Material_DB + Labor_Rates
+MASTER DATA (Maintain Once -> Reused Everywhere)
+Settings (Tax / Overhead / Target Margin / Overrun Threshold) + Material_DB + Labor_Rates
                                        |
                                        v
-[1] Lead_Tracker          -> Log inquiries, pipeline aging & projected profit
+[1] Lead_Tracker          -> Client inquiries, pipeline aging & projected profit
          |
          v
-[2] Quote_Builder         -> Pull standard rates + overhead + target margin -> Exact tax-inclusive quote
+[2] Quote_Builder         -> Standard rates + overhead + target margin -> Tax-inclusive quote
          |
          v
-[3] Approved_Jobs         -> Lock winning contract value & original budget baseline under one Job_ID
+[3] Approved_Jobs         -> Locks contract value & original cost baseline under one Job_ID
          |
-         +---> [4a] Schedule        -> Track milestones & automatic overdue alerts
-         +---> [4b] Labor_Log       -> Turn field hours into dollar costs automatically
-         +---> [4c] Material_Usage  -> Turn material draws into dollar costs automatically
+         +---> [4a] Schedule        -> Milestones, completion % & overdue day count
+         +---> [4b] Labor_Log       -> Field hours multiplied by standard trade rates
+         +---> [4c] Material_Usage  -> Material quantities multiplied by standard unit costs
          |
          v
-[5] Job_Cost_Engine       -> Live Estimate vs. Actual Variance + Automatic Cost Overrun Alerts
+[5] Job_Cost_Engine       -> Estimate vs. Actual variance + Overrun status flags
          |
-         +---> [6] Profit_Dashboard -> Owner cockpit: real profit, margin & overrun count
-         +---> [7] Customer_History -> Repeat client profit contribution & LTV value tiers
+         +---> [6] Profit_Dashboard -> Summary of revenue, actual cost, net profit & overruns
+         +---> [7] Customer_History -> Cumulative profit, average margin & client tiers (LTV)
 ```
 
-### Beyond Data Entry: 4 Owner Decisions Answered Automatically
-
-This workbook isn't just a digital logbook—it is your operational co-pilot designed to answer the four questions every growing contractor actually needs to know:
-
-1. **Which jobs are truly making money—and which ones are quietly bleeding?** (`Job_Cost_Engine` + `Profit_Dashboard`)
-2. **Are our estimates consistently accurate, or are we underpricing certain work?** (`Approved_Jobs` Baseline vs. Actual Variance)
-3. **Which repeat clients drive real net profit vs. just keeping us busy?** (`Customer_History` LTV Tiers)
-4. **Which active leads and overdue milestones need attention today?** (`Lead_Tracker` + `Schedule`)
-
-### Stop Being a Data Mule: Everyday Pain Points -> Automated Fixes
-
-| Everyday Contractor Headache | Automated Module | How the System Solves It Automatically |
+| Everyday Operational Need | Core Sheet(s) | What It Handles Automatically |
 | :--- | :--- | :--- |
-| **"I type the same job and client info into 5 different files."** | Unified `Job_ID` Flow | Enter source records once; downstream quotes, schedules, cost sheets, and customer history pull the data automatically. |
-| **"Every quote takes forever because I look up material and labor rates from scratch."** | `Quote_Builder` + `Material_DB` + `Labor_Rates` | Build your own 1-page Master Price Book once so anyone on your team produces consistent, margin-protected quotes in under 60 seconds. |
-| **"Once a job starts, nobody remembers our original cost baseline."** | `Approved_Jobs` + `Schedule` | Locks the winning quote's exact estimated cost under a permanent `Job_ID` alongside milestone dates and overdue flags. |
-| **"Paper timesheets and supply receipts take hours to tally—and still get lost."** | `Labor_Log` + `Material_Usage` | Matches every logged crew hour and material unit to its `Job_ID` and calculates live dollar costs via pre-built lookups. |
-| **"I only find out a job lost money weeks after we finish and get paid."** | `Job_Cost_Engine` + `Profit_Dashboard` | Aggregates actual labor, materials, and overhead in real time against your locked baseline and flashes **Overrun Alerts** early. |
-| **"We have years of past jobs, but zero organized client history for future bidding."** | `Customer_History` | Automatically accumulates each customer's project count, total revenue, real net profit, and average margin for smarter future quotes. |
+| **Avoiding duplicate entry across stages** | Unified `Job_ID` Flow | Connects leads, quotes, approved baselines, schedules, logs, and profit summaries under one project key. |
+| **Building consistent quotes quickly** | `Quote_Builder` + `Material_DB` + `Labor_Rates` | Pulls standard unit costs and hourly rates from one master table and calculates tax-inclusive quotes at your target margin. |
+| **Preserving the original bid baseline** | `Approved_Jobs` + `Schedule` | Records the winning estimate separately from actual spending and flags overdue project milestones. |
+| **Turning field logs into job costs** | `Labor_Log` + `Material_Usage` | Matches recorded crew hours and material quantities to each `Job_ID` and calculates dollar costs via lookups. |
+| **Monitoring budget vs. actuals** | `Job_Cost_Engine` + `Profit_Dashboard` | Aggregates actual labor, materials, and allocated overhead against the locked baseline and highlights overruns. |
+| **Reviewing repeat client profitability** | `Customer_History` | Summarizes project count, total revenue, net profit, and average margin per customer. |
+
+### Part 2: Optional Paid Modules (Available in the Store Edition)
+
+For contractors whose workflow extends beyond core labor-and-material tracking, five lightweight, formula-driven modules plug directly into the same `Job_ID` and `Quote_ID` structure (no VBA or macros):
+
+1. **Client-Ready Quote Sheet (`Client_Quote_PDF`):**  
+   Select any `Quote_ID` from a dropdown to populate a clean, print-ready proposal formatted for PDF export—displaying client details, line items, taxes, and payment terms while keeping your internal unit costs, overhead rate, and target margin hidden.
+2. **Change Order Tracker (`Change_Order_Log`):**  
+   Logs mid-job client additions or scope adjustments under the same `Job_ID` (`Pending / Approved / Rejected`). Preserves your original bid baseline untouched while calculating **Revised Contract Value** and **Revised Budget** side by side in `Job_Cost_Engine`.
+3. **Subcontractor, Equipment & Site Fee Log (`Sub_Equip_Log`):**  
+   Records third-party subcontractor invoices, equipment rentals, permits, and disposal fees per `Job_ID`. Rolls directly into actual project cost with a central setting in `Settings` to control how overhead applies to subcontracted items.
+4. **Progress Billing & Payment Tracker (`Progress_Billing`):**  
+   Tracks deposits, milestone draws, retainage, due dates, and received payments per `Job_ID`—surfacing collected percentage, remaining balance, and overdue invoice flags alongside project profit.
+5. **Pricing & Cost Sensitivity Check (`Pricing_Stress_Test`):**  
+   Imports any `Quote_ID` into a simple what-if check so you can test how a client discount request (e.g., `-10%`), a material price increase, or extra labor hours affect remaining net profit and your break-even price before signing.
 
 ---
 
-## Honest Scope Check: What This Excel System Solves (And What It Doesn't)
+## Scope & Boundaries: What This System Covers (And What It Does Not)
 
-We believe great tools are honest about their boundaries. This workbook is deliberately engineered as a **lightweight, single-owner or small-team operational decision system**—not a bloated enterprise ERP.
+This workbook is deliberately built as a **lightweight operational and decision-support tool** for solo operators and small-to-medium teams, rather than a full enterprise ERP.
 
-| Business Challenge | Can This Excel System Solve It? | Straightforward Explanation |
+| Operational Area | Covered by This Workbook? | Practical Note |
 | :--- | :---: | :--- |
-| **Eliminating duplicate data entry across leads, quotes, jobs & profit** | ✅ **Yes (Built-In)** | Unified `Job_ID` connects the entire project chain automatically. |
-| **Standardizing quotes using shared material & labor rate tables** | ✅ **Yes (Built-In)** | `Material_DB` and `Labor_Rates` keep pricing fast and consistent. |
-| **Tracking actual labor/material costs & live budget-vs.-actual variance** | ✅ **Yes (Built-In)** | `Labor_Log`, `Material_Usage`, and `Job_Cost_Engine` roll up costs automatically. |
-| **Building automatic profit dashboards & repeat-customer history** | ✅ **Yes (Built-In)** | `Profit_Dashboard` and `Customer_History` update dynamically with zero manual summarizing. |
-| **Crew communication & resolving on-site scheduling conflicts** | ⚠️ **Partially (Management Habit)** | `Schedule` tracks dates and flags overdue milestones, but day-to-day crew coordination still relies on your team communication. |
-| **Real-time 50-person multi-user editing & role permissions** | ❌ **Out of Scope** | Best handled by a dedicated cloud database or SaaS platform. |
-| **Enterprise ERP procurement, automated payroll & tax filing** | ❌ **Out of Scope** | Keep your dedicated payroll/bookkeeping software for tax compliance; use this workbook to control job profitability. |
-
-*If you need an enterprise ERP for 50 concurrent office users, please skip this template. If you are a solo contractor, remodeler, or small-to-medium crew tired of flying blind on scattered spreadsheets, this is built directly for you.*
-
----
-
-## Pro-Level Clarity in 60 Seconds (Without Becoming an Excel Expert)
-
-Go from late-night receipt math to clean, executive-level job control in four quick steps:
-
-1. **Set 6 Global Rules Once (`Settings`):** Enter your **Currency Symbol, Tax Rate, Overhead Rate, Target Profit Margin, Overrun Alert Threshold (%), and Exchange Rate**. Every quote, cost engine, and dashboard across all 12 sheets updates automatically.
-2. **Paste Your Price Book (`Material_DB` & `Labor_Rates`):** Enter your standard material unit costs and crew hourly rates once. Update a price here anytime and all future quotes and cost logs stay accurate.
-3. **Log Daily Activity:** Track inquiries, generate tax-inclusive quotes in 1 minute, assign a `Job_ID` upon approval, and drop in crew hours and material draws as work progresses.
-4. **Act on Instant Signals:** Open `Profit_Dashboard` and `Job_Cost_Engine` to spot stalled leads, bleeding budgets, and top-profit clients in under 60 seconds—then get back to real job-site work with total peace of mind.
-
-### Why Everyday Contractors Love This Workflow
-
-* **Quote Like a $5M Company in Under 1 Minute:** Stop guessing quotes on the back of a napkin. Deliver clean, mathematically sound, tax-inclusive bids that protect your margin and boost client confidence.
-* **Zero Formula Dragging or `#REF!` Headaches:** Powered by modern Excel dynamic-array logic (`XLOOKUP`, `MAP`, `LAMBDA`, `FILTER`), calculations expand automatically as you add new jobs and rows. Just paste your data and go.
-* **Spend a Little, Protect Thousands:** Preventing just *one* missed overhead calculation or quiet cost overrun pays for this workbook 20x over—while saving $2,400–$6,000/year compared to construction SaaS subscriptions.
-* **100% Local & Private:** Your crew wage rates, vendor pricing, markups, and client lists stay strictly on your own hard drive—never locked behind a recurring cloud paywall.
-* **Actively Maintained Flagship Tool + 30-Day Guarantee:** Continuously refined based on real contractor feedback and backed by a **30-day, no-questions-asked 100% money-back guarantee**.
+| **Unified Lead-to-Profit data flow & eliminating re-entry** | ✅ **Yes** | Linked automatically via `Job_ID`. |
+| **Standardized quoting with shared material & labor tables** | ✅ **Yes** | Maintained centrally in `Material_DB`, `Labor_Rates`, and `Settings`. |
+| **Actual labor/material costing & budget-vs.-actual variance** | ✅ **Yes** | Calculated automatically in `Job_Cost_Engine` and `Profit_Dashboard`. |
+| **Customer profitability & historical bidding reference** | ✅ **Yes** | Summarized automatically in `Customer_History`. |
+| **Optional quotes PDF, change orders, subs, billing & stress test** | ✅ **Yes (Optional Paid Modules)** | Built on the same `Job_ID` / `Quote_ID` structure with zero macros. |
+| **Daily crew coordination & on-site scheduling conflicts** | ⚠️ **Partial (Management Process)** | `Schedule` tracks dates and overdue tasks, while live crew coordination still relies on team communication. |
+| **Real-time multi-user cloud editing (20+ concurrent users)** | ❌ **Out of Scope** | Better served by a dedicated cloud database or SaaS platform. |
+| **Automated payroll, tax filing & enterprise procurement ERP** | ❌ **Out of Scope** | Intended to work alongside your standard bookkeeping/payroll software, not replace it. |
 
 ---
 
-## Who This Is Built For (Trade-Specific Use Cases)
+## Simple 4-Step Setup & Daily Workflow
 
-Designed for hands-on builders, specialty trades, and small-to-medium operations teams who want instant financial clarity without enterprise overhead:
+1. **Configure 6 Parameters Once (`Settings`):** Set Currency Symbol, Tax Rate, Overhead Rate, Target Margin, Overrun Alert Threshold, and Exchange Rate.
+2. **Enter Your Price Book (`Material_DB` & `Labor_Rates`):** List your standard materials and crew hourly rates once. Updating a unit price here keeps future quotes and cost logs aligned.
+3. **Record Work as It Happens:** Log inquiries in `Lead_Tracker`, generate quotes in `Quote_Builder`, assign a `Job_ID` in `Approved_Jobs`, and record hours and materials as jobs progress.
+4. **Review Signals Regularly:** Check `Job_Cost_Engine`, `Profit_Dashboard`, and `Customer_History` to review active variances, overall margin, and client performance.
 
-* **General Contractors (GC) & Home Builders** (`General Contractor Estimating & Budget vs. Actual Template`): Lock in multi-phase residential or light-commercial baselines and spot subcontractor or material overruns before final billing.
-* **Home Remodelers & Renovation Contractors** (`Remodeling Cost Estimator & Project Profit Tracker`): Price kitchen, bath, and whole-home renovations accurately by linking `Material_DB` and `Labor_Rates` directly to quotes.
-* **HVAC, Plumbing & Electrical Subcontractors** (`MEP Trade Service & Project Costing Spreadsheet`): Track high-volume service calls and installations, compare quoted vs. actual field hours, and protect margins on parts and equipment.
-* **Roofing, Siding, Painting & Drywall Contractors** (`Material Takeoff & Labor Hour Costing Calculator`): Stop material waste and crew labor creep from silently eating your profit by logging daily consumption per `Job_ID`.
-* **Landscaping, Hardscaping & Concrete Contractors** (`Outdoor Construction Quote Builder & Crew Time Tracker`): Calculate overhead allocation and target profit margins in seconds during peak busy seasons.
-* **Handyman Businesses & Solo Owner-Operators** (`Simple Contractor CRM, Quote Generator & Job Profit Tracker`): Stop pricing from gut feelings. Turn inquiries into professional, margin-protected quotes and know your exact take-home profit on every job.
-* **Construction Estimators & Field Project Managers** (`Work-in-Progress [WIP] Cost Variance & Margin Dashboard`): Align the estimating desk and the field crew around one shared, unchangeable budget baseline.
+### Trade & Business Scenarios Supported
 
----
+* **General Contractors (GC) & Home Builders** (`General Contractor Estimating & Budget vs. Actual Template`): Multi-phase residential or light-commercial cost tracking.
+* **Home Remodelers & Renovation Contractors** (`Remodeling Cost Estimator & Project Profit Tracker`): Kitchen, bath, and renovation quoting linked to unit price books.
+* **HVAC, Plumbing & Electrical Subcontractors** (`MEP Trade Service & Project Costing Spreadsheet`): Service calls and installation labor/parts margin tracking.
+* **Roofing, Siding, Painting & Drywall Contractors** (`Material Takeoff & Labor Hour Costing Calculator`): Material consumption and crew hour tracking per `Job_ID`.
+* **Landscaping, Hardscaping & Concrete Contractors** (`Outdoor Construction Quote Builder & Crew Time Tracker`): Fast overhead-allocated quoting during seasonal peaks.
+* **Handyman Businesses & Solo Owner-Operators** (`Simple Contractor CRM, Quote Generator & Job Profit Tracker`): Straightforward quoting and job-by-job profit visibility.
+* **Construction Estimators & Field Project Managers** (`Work-in-Progress [WIP] Cost Variance & Margin Dashboard`): Shared budget baseline between estimating and field execution.
 
-## Try Before You Buy: Interactive Demo, Preview & 3-Way Comparison
+### Practical Comparison: Scattered Spreadsheets vs. This System vs. Enterprise ERP
 
-See exactly how the logic works before spending a dollar:
-
-1. **Test the Quoting & Margin Math Live (Free, No Signup):** [Launch the Interactive Contractor Estimating & Job Costing Web App](https://hyvoid.github.io/construction-job-costing-excel-template/)  
-   *Experience how fast accurate estimating feels in your browser—then bring the full 12-sheet connected lifecycle home to Excel for live job tracking, overrun alerts, and customer LTV history.*
-2. **Inspect the Workbook Layout First:** [View the Read-Only Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/11SgOzJ9AbEpm-k-HwzQkvadHOMhK77PG/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)  
-   > *Compatibility Note:* Because this workbook uses modern Microsoft Excel dynamic-array functions (`MAP`, `LAMBDA`, `XLOOKUP`), Google Sheets preview may occasionally display `#NAME?` warnings. These are preview-only platform differences—opening the downloaded `.xlsx` file in Microsoft Excel (365 / 2021+) runs all formulas smoothly out of the box.
-3. **Download the Complete Offline Excel System:** [Get Instant Access on Theseus Workshop (One-Time Purchase · 30-Day Money-Back Guarantee)](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)
-
-### How It Compares: DIY Spreadsheets vs. This Connected System vs. Enterprise ERP
-
-| Comparison Factor | Typical DIY Spreadsheets | **This Connected Excel System** | Enterprise Construction ERP |
+| Factor | Scattered DIY Spreadsheets | **This Connected Workbook** | Enterprise Construction ERP |
 | :--- | :--- | :--- | :--- |
-| **Total Cost** | Free (but costly in hidden profit leaks & late-night hours) | **One-Time Purchase (Own Forever)** | $200–$500/month ($2,400–$6,000/yr) |
-| **Setup & Learning Curve** | Weeks of trial-and-error & debugging formulas | **Ready in 60 Seconds (Paste & Go)** | Weeks/months of onboarding & training |
-| **Lead-to-Profit Connection** | Disconnected files; constant copy-pasting | **100% Connected via Unified `Job_ID`** | Connected, but buried in complex menus |
-| **Estimate-to-Actual Feedback** | Usually calculated weeks late (or never) | **Live Variance + Automatic Overrun Alerts** | Live, but requires full admin staff |
-| **Pricing Consistency** | Hardcoded numbers that break when costs rise | **Central `Settings`, `Material_DB` & `Labor_Rates`** | Centralized, often locked behind tiers |
-| **Data Privacy & Ownership** | Local, but fragile | **100% Local Offline Excel (Full Control)** | Cloud-locked; lose access if you cancel |
+| **Cost Structure** | Free, but time-consuming to maintain | **Free Core Access (Google Sheets via Discussions) / One-Time Store Purchase for Offline Excel & Optional Modules** | $200–$500/month recurring subscription |
+| **Setup Effort** | Build and debug formulas yourself | **Pre-built structure; paste your own rates and start** | Weeks or months of onboarding |
+| **Data Continuity** | Separate files; manual copy-pasting | **Connected end-to-end via `Job_ID`** | Connected, with higher interface complexity |
+| **Estimate vs. Actual Tracking** | Often reconciled late or manually | **Live variance & threshold alerts** | Live, typically requiring dedicated admin staff |
+| **Data Ownership** | Local files | **Local offline Excel file (or your own Google Sheet copy)** | Cloud-hosted vendor platform |
 
 ---
 
 ## About Theseus Workshop
 
-**Theseus Workshop** was built on a simple belief: **you shouldn't need an MBA, a consulting firm, or a $500/month enterprise software stack to make expert-level business decisions.**
+**Theseus Workshop** builds clean, practical Excel decision-support tools across **construction, cash flow management, supply chain, lean production, and cost allocation / compliance**.
 
-Whether you are managing jobs in **construction**, forecasting **cash flow**, coordinating **supply chains**, optimizing **lean production**, or handling **cost allocation and compliance**, we take proven operational frameworks used by top professionals and pack them into **simple, grab-and-go Excel systems** that everyday business owners can actually use.
+Our aim is straightforward: take proven operational frameworks that normally require specialized training or expensive enterprise software, and turn them into concise, restrained tools that everyday operators can actually use in their daily work.
 
-Every tool in our catalog answers one practical question:
-
-> *"What exact numbers need to be connected in one place so you can make your next business decision confidently in under 60 seconds?"*
-
-### Ready to Take Control of Your Job Profits?
-* 🧪 **Test Drive Free in Browser:** [Launch Interactive Construction Job Costing Calculator](https://hyvoid.github.io/construction-job-costing-excel-template/)
-* 📥 **Get the Full Offline Excel System:** [Download the Construction Job Costing & Quote Builder Workbook (30-Day Money-Back Guarantee)](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)
-* 🏛️ **Explore the Full Toolkit Store:** [Browse All Ready-to-Use Business & Operations Excel Systems at TheseusWorkshop.com](https://www.theseusworkshop.com)
+* 🌐 **Try the Free Web Calculator:** [Launch Interactive Construction Job Costing Web App](https://hyvoid.github.io/construction-job-costing-excel-template/)
+* 📥 **Offline Excel & Optional Modules:** [Visit the Theseus Workshop Product Page](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)
+* 💬 **Request Free Google Sheets Link (24h):** Leave your email and repository name (`construction-job-costing-excel-template`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+* 🏛️ **Browse All Tools:** [TheseusWorkshop.com](https://www.theseusworkshop.com)
 
 ---
 
-## Technical Details & Architecture Deep-Dive
+## Technical Details & Formula Reference
 
-Want to audit every sheet, formula, validation rule, and accounting assumption before downloading? Expand the full technical documentation below.
+Expand the section below to inspect the full 12-sheet architecture, central control cells, worked example, formula logic, validation rules, and operating cadence.
 
 <details>
 <summary>Click to expand full technical architecture, formula logic & operating manual</summary>
 
 ### Workbook Architecture
 
-The workbook consists of **12 core sheets** organized into three functional layers. The architecture separates controlled master data from operational records and downstream calculations, maintaining a clean directional flow from input -> calculation -> output.
+The core workbook consists of **12 sheets** organized into three functional layers, maintaining a clear directional flow from input -> calculation -> output.
 
 | Layer | Sheet | Primary Role |
 |---|---|---|
@@ -229,6 +204,8 @@ The workbook consists of **12 core sheets** organized into three functional laye
 | **Engine & Analytics** | `Job_Cost_Engine` | Actual project costing and profitability |
 | | `Profit_Dashboard` | Management-level profitability analysis |
 | | `Customer_History` | Customer-level commercial history |
+
+*(When optional paid modules are included, `Client_Quote_PDF` and `Pricing_Stress_Test` read from `Quote_Builder` via `Quote_ID`, while `Change_Order_Log`, `Sub_Equip_Log`, and `Progress_Billing` connect to `Approved_Jobs` and `Job_Cost_Engine` via `Job_ID`.)*
 
 The principal data flow is:
 
@@ -264,13 +241,9 @@ The principal data flow is:
                 Profit_Dashboard  Customer_History
 ```
 
-The central design principle is **Unified Master Key**: `Job_ID` links the approved job to schedule records, labor records, material usage, and the job-cost engine. This eliminates the data-island problem between commercial planning and project execution.
-
 ### Central Control Layer
 
-`Settings` is the workbook's single point of maintenance.
-
-The defined parameters are:
+`Settings` is the workbook's single point of maintenance:
 
 | Cell | Parameter | Default | Used For |
 |---|---|---:|---|
@@ -281,152 +254,54 @@ The defined parameters are:
 | `B6` | Overrun Threshold | `5.00%` | Project cost warning |
 | `B7` | USD/CAD Exchange Rate | `1.0000` | Reserved currency conversion |
 
-These values are deliberately centralized. Downstream formulas reference `Settings` rather than hardcoding values such as `0.13`, `0.10`, or `0.25`. The implementation cross-check confirms that the tax, overhead, target margin, and overrun parameters propagate across all relevant calculation modules.
+Downstream formulas reference `Settings` directly rather than hardcoding values such as `0.13`, `0.10`, or `0.25`.
 
-### Three Traps That Catch Even Experienced Contractors
+### Three Common Costing Traps & Corrected Reasoning
 
 #### Trap 1 — Treating the Original Quote Margin as the Current Project Margin
+* **Hidden assumption:** The estimate remains representative after execution starts.
+* **Corrected reasoning:** Preserve estimated cost as a baseline in `Approved_Jobs` and compute actual cost independently from `Labor_Log` and `Material_Usage`.
+* **Formula logic:**
+  ```excel
+  Contract_Revenue = Contract_Amount / (1 + Settings!$B$3)
+  Actual_Profit    = Contract_Revenue - Actual_Total_Cost
+  Actual_Margin    = Actual_Profit / Contract_Revenue
+  ```
 
-1. **Decision made:** A project was accepted because the estimate showed an acceptable target margin.
-2. **Hidden assumption:** The original estimate is treated as if it remains representative after execution begins.
-3. **What changes the decision:** Actual labor hours and material consumption can exceed the original assumptions.
+#### Trap 2 — Judging Profitability From Direct Costs Alone
+* **Hidden assumption:** Direct labor and materials represent total project cost.
+* **Corrected reasoning:** Apply the centralized overhead rate consistently to both estimated direct cost and actual direct cost.
+* **Formula logic:**
+  ```excel
+  Overhead_Allocation = (Actual_Material_Cost + Actual_Labor_Cost) * Settings!$B$4
+  Actual_Total_Cost   = Actual_Material_Cost + Actual_Labor_Cost + Overhead_Allocation
+  ```
 
-```text
-Original Estimate -> Target Margin -> Project Approved
-Actual Execution  -> Higher Labor + Material Cost -> Lower Actual Margin
-```
-
-4. **Why the reasoning fails:** The original quote represents a planned cost structure—not evidence of actual consumption.
-5. **Corrected reasoning:** Keep the estimated cost as a baseline and calculate actual cost independently from `Labor_Log` and `Material_Usage`.
-6. **Corrected decision:** Monitor the project for margin deterioration while corrective action is still possible.
-
-<details>
-<summary>Formula logic</summary>
-
-The actual profitability chain is:
-
-```text
-Contract Revenue - Actual Total Cost = Actual Profit
-Actual Profit / Contract Revenue     = Actual Margin
-```
-
-The implementation defines contract revenue on a tax-exclusive basis:
-
-```excel
-=Contract_Amount/(1+Settings!$B$3)
-```
-
-Actual profit is then calculated as tax-exclusive contract revenue less actual total cost.
-
-</details>
-
-#### Trap 2 — Judging Project Profitability From Direct Costs Alone
-
-1. **Decision made:** Material and labor costs appear to remain below contract revenue, so the project is considered healthy.
-2. **Hidden assumption:** Direct labor and material are treated as the complete economic cost of the project.
-3. **What changes the decision:** Indirect management costs are not visible in direct project expenditure but still need to be allocated.
-4. **Why the reasoning fails:** The workbook's commercial model defines project cost as direct material + direct labor + allocated overhead.
-5. **Corrected reasoning:** Apply the centralized overhead rate consistently to the direct-cost base.
-6. **Corrected decision:** Project margin is evaluated using the same cost structure used during estimating.
-
-```text
-Actual Material Cost + Actual Labor Cost
-        |
-        v
-Direct Actual Cost + Overhead Allocation
-        |
-        v
-Actual Total Cost
-```
-
-<details>
-<summary>Formula logic</summary>
-
-```excel
-Overhead_Allocation =
-    (Actual_Material_Cost + Actual_Labor_Cost)
-    * Settings!$B$4
-
-Actual_Total_Cost =
-    Actual_Material_Cost
-    + Actual_Labor_Cost
-    + Overhead_Allocation
-```
-
-The implementation applies the exact same overhead allocation concept to both quotation-stage costing and actual job costing.
-
-</details>
-
-#### Trap 3 — Waiting Until Project Closeout to Detect Cost Overrun
-
-1. **Decision made:** Management waits until project completion to determine whether the project stayed within budget.
-2. **Hidden assumption:** Cost variance is treated as a reporting metric rather than an operational control signal.
-3. **What changes the decision:** A project can exceed its estimated cost before completion, while remaining work could still be controlled.
-4. **Why the reasoning fails:** A late warning explains the final result but cannot recover costs already incurred.
-5. **Corrected reasoning:** Compare actual total cost with the original estimated total cost and evaluate the variance against the centralized overrun threshold.
-6. **Corrected decision:** Any project crossing the configured threshold immediately flags as an exception requiring management attention.
-
-```text
-Estimated Total Cost -> Actual Total Cost -> Cost Variance -> Overrun Threshold -> Normal / Warning / Severe Overrun
-```
-
-<details>
-<summary>Formula logic</summary>
-
-The implementation defines `Cost_Variance` as:
-
-```excel
-=Actual_Total_Cost-Estimated_Total_Cost
-```
-
-The warning logic evaluates the actual cost-overrun percentage against `Settings!B6`. The dashboard then counts projects classified as severe cost overruns.
-
-</details>
+#### Trap 3 — Waiting Until Project Closeout to Check Variance
+* **Hidden assumption:** Cost variance is a post-project reporting metric rather than an active control signal.
+* **Corrected reasoning:** Compare actual accumulated cost against the original estimated total cost continuously and evaluate variance against `Settings!B6`.
+* **Formula logic:**
+  ```excel
+  Cost_Variance = Actual_Total_Cost - Estimated_Total_Cost
+  ```
 
 ### Full Worked Example Scenario
 
-A contractor accepts a project with a tax-inclusive contract amount of **$113,000**.
+A contractor accepts a project with a tax-inclusive contract amount of **$113,000** at a **13%** tax rate (`$100,000` tax-exclusive revenue).
 
-The configured tax rate is **13%**, so the tax-exclusive contract revenue is:
-
-```text
-$113,000 / 1.13 = $100,000
-```
-
-The original quote contains:
-
-| Cost Component | Estimated |
-|---|---:|
-| Materials | $42,000 |
-| Labor | $35,000 |
-| Overhead allocation (10%) | $7,700 |
-| **Estimated Total Cost** | **$84,700** |
-| **Initial Profit** | **$15,300** |
-| **Initial Margin** | **15.30%** |
-
-During execution, actual records accumulate:
-
-| Cost Component | Actual |
-|---|---:|
-| Materials | $47,000 |
-| Labor | $40,000 |
-| Overhead allocation (10%) | $8,700 |
-| **Actual Total Cost** | **$95,700** |
-| **Actual Profit** | **$4,300** |
-| **Actual Margin** | **4.30%** |
-
-The project has moved from a **15.30% projected margin to a 4.30% actual margin**.
+| Cost Component | Estimated | Actual |
+|---|---:|---:|
+| Materials | $42,000 | $47,000 |
+| Labor | $35,000 | $40,000 |
+| Overhead allocation (10%) | $7,700 | $8,700 |
+| **Total Cost** | **$84,700** | **$95,700** |
+| **Profit** | **$15,300** | **$4,300** |
+| **Margin** | **15.30%** | **4.30%** |
 
 * **Cost variance:** `$95,700 - $84,700 = $11,000`
-* **Cost-overrun percentage:** `$11,000 / $84,700 = 12.99%`
+* **Cost-overrun percentage:** `$11,000 / $84,700 = 12.99%` (exceeds the default `5.00%` threshold)
 
-With the default `5.00%` overrun threshold, this project is clearly outside normal cost control.
-
-The correct management conclusion is **not simply "the project is still profitable."** The actionable conclusion is:
-
-> **The project remains positive in absolute profit, but its cost structure has materially deteriorated and requires immediate intervention.**
-
-The next review should pinpoint whether the variance originated from labor hours, material consumption, or both—and whether remaining work can be brought back under control. This is why `Job_Cost_Engine` preserves both the original estimate and actual execution costs side by side.
+While absolute profit remains positive, the project's cost structure has deteriorated significantly and warrants review of labor hours and material usage before remaining work is completed.
 
 ### Formula Reference
 
@@ -454,8 +329,6 @@ The next review should pinpoint whether the variance originated from labor hours
 )
 ```
 
-**Purpose:** Calculates how long an opportunity remains active in the pipeline while treating won and lost leads as closed.
-
 **Potential profit**
 
 ```excel
@@ -472,25 +345,10 @@ The next review should pinpoint whether the variance originated from labor hours
 )
 ```
 
-**Purpose:** Converts estimated project budget into potential profit using the centralized target-margin assumption rather than a hardcoded percentage.
-
 </details>
 
 <details>
 <summary>Quote and Estimate Calculations</summary>
-
-The quote calculation follows:
-
-```text
-(Material Quantity * Standard Material Cost)
-+ (Estimated Labor Hours * Standard Labor Rate)
-        |
-        v
-Direct Cost + Overhead Allocation
-        |
-        v
-Estimated Total Cost -> Target Margin -> Tax -> Suggested Quote
-```
 
 **Suggested quote logic**
 
@@ -508,14 +366,12 @@ Estimated Total Cost -> Target Margin -> Tax -> Suggested Quote
 (Quote_Amount/(1+Settings!$B$3))
 ```
 
-`Quote_Builder` uses `XLOOKUP` to retrieve standard material and labor rates, while `MAP` and `LAMBDA` allow calculation columns to spill dynamically as records expand.
+`Quote_Builder` uses `XLOOKUP` to retrieve standard material and labor rates, while `MAP` and `LAMBDA` spill calculations dynamically as rows expand.
 
 </details>
 
 <details>
 <summary>Approved Job Baseline</summary>
-
-**Estimated total cost carried from the quote**
 
 ```excel
 =MAP(
@@ -535,90 +391,6 @@ Estimated Total Cost -> Target Margin -> Tax -> Suggested Quote
     )
 )
 ```
-
-**Initial projected profit**
-
-```excel
-=(Contract_Amount/(1+Settings!$B$3))
--Estimated_Total_Cost
-```
-
-**Initial projected margin**
-
-```excel
-=Initial_Projected_Profit
-/
-(Contract_Amount/(1+Settings!$B$3))
-```
-
-Preserves the exact commercial economics at the moment a quote becomes an approved job.
-
-</details>
-
-<details>
-<summary>Actual Labor and Material Cost</summary>
-
-**Actual labor cost**
-
-```excel
-=Actual_Hours*Hourly_Rate
-```
-
-The hourly rate is retrieved from `Labor_Rates` based on `Labor_Code`.
-
-**Actual material cost**
-
-```excel
-=Actual_Quantity*Standard_Material_Cost
-```
-
-The material cost is retrieved from `Material_DB` using the material code. Both actual-cost streams are grouped by `Job_ID` before entering `Job_Cost_Engine`.
-
-</details>
-
-<details>
-<summary>Job Cost and Profitability</summary>
-
-**Tax-exclusive contract revenue**
-
-```excel
-=Contract_Amount/(1+Settings!$B$3)
-```
-
-**Actual overhead allocation**
-
-```excel
-=(Actual_Material_Cost+Actual_Labor_Cost)
-*Settings!$B$4
-```
-
-**Actual total cost**
-
-```excel
-=Actual_Material_Cost
-+Actual_Labor_Cost
-+Overhead_Allocation
-```
-
-**Actual profit**
-
-```excel
-=Contract_Revenue-Actual_Total_Cost
-```
-
-**Actual margin**
-
-```excel
-=Actual_Profit/Contract_Revenue
-```
-
-**Cost variance**
-
-```excel
-=Actual_Total_Cost-Estimated_Total_Cost
-```
-
-The overrun condition compares actual cost variance with the configured `Settings!B6` threshold rather than embedding a fixed percentage inside the formula.
 
 </details>
 
@@ -673,14 +445,10 @@ The overrun condition compares actual cost variance with the configured `Setting
 )
 ```
 
-Distinguishes completed work from incomplete work that has exceeded its planned end date.
-
 </details>
 
 <details>
 <summary>Customer History and Value Analysis</summary>
-
-**Customer list**
 
 ```excel
 =UNIQUE(
@@ -696,24 +464,6 @@ Distinguishes completed work from incomplete work that has exceeded its planned 
     )
 )
 ```
-
-**Total profit contribution**
-
-```excel
-=MAP(
-    Customer_List,
-    LAMBDA(
-        customer,
-        SUMIF(
-            Job_Cost_Engine!B:B,
-            customer,
-            Job_Cost_Engine!K:K
-        )
-    )
-)
-```
-
-**Customer value classification**
 
 ```excel
 =MAP(
@@ -735,48 +485,27 @@ Distinguishes completed work from incomplete work that has exceeded its planned 
 )
 ```
 
-Classifies customers by cumulative profit contribution and average margin rather than raw revenue alone.
-
 </details>
 
-### Validation Rules
+### Validation Rules & Technical Notes
 
 | Field / Area | Rule | Error Behavior |
 |---|---|---|
-| `Settings!B3` Tax Rate | Valid percentage used consistently across quote and revenue calculations. | Incorrect configuration produces inconsistent tax-inclusive and tax-exclusive amounts. |
-| `Settings!B4` Overhead Rate | Maintained centrally rather than embedded in formulas. | Project costing becomes inconsistent if manually overridden elsewhere. |
-| `Settings!B5` Target Margin | Valid percentage used by lead potential and quote calculations. | Incorrect value changes projected commercial economics. |
-| `Settings!B6` Overrun Threshold | Valid percentage used by job-cost warnings. | Incorrect value changes the sensitivity of cost alerts. |
-| `Material_Code` | Must correspond to a valid record in `Material_DB`. | Lookup may return `#N/A` or zero when missing or malformed. |
-| `Labor_Code` | Must correspond to a valid record in `Labor_Rates`. | Hourly rate cannot be retrieved correctly. |
-| `Job_ID` | Must reference the relevant approved project. | Labor/material transactions detach from the correct project. |
-| `Actual_Hours` | Numeric value representing actual project labor consumption. | Invalid values distort actual labor cost. |
-| `Actual_Quantity` | Numeric value tied to the relevant material code. | Invalid values distort actual material cost. |
-| `Completion_Pct` | Expected range is `0%–100%`. | Values at or above 100% are treated as completed; incomplete overdue work triggers an alert. |
-| Dynamic-array output range | Spill destination must remain clear. | Occupied cells generate `#SPILL!`. |
-| Excel calculation mode | Must remain **Automatic**. | Changes to `Settings` will not propagate immediately if set to Manual. |
-| Currency formatting | Monetary cells must use the intended currency format. | Values may display with the wrong symbol even when the underlying number is correct. |
+| `Settings!B3:B6` | Maintain tax, overhead, target margin, and overrun threshold centrally. | Hardcoding overrides breaks consistency across sheets. |
+| `Material_Code` / `Labor_Code` | Must match an entry in `Material_DB` / `Labor_Rates`. | Missing codes return `#N/A` or zero. |
+| `Job_ID` | Must match an approved project in `Approved_Jobs`. | Detached transactions will not roll into `Job_Cost_Engine`. |
+| Dynamic-array spill ranges | Keep calculated output columns clear. | Occupied cells trigger `#SPILL!`. |
+| Excel version & calculation mode | Requires **Microsoft 365 / Excel 2021+** with **Automatic Calculation** enabled. | Older versions may not support `MAP`/`LAMBDA`; manual mode delays updates. |
 
-### Implementation Notes & Operating Rhythm
+### Recommended Review Cadence
 
-* **Dynamic-Array Design (Microsoft 365 / Excel 2021+):** Built with `XLOOKUP`, `FILTER`, `UNIQUE`, `SUMIFS`, `MAP`, `LET`, and `LAMBDA` to eliminate routine formula dragging as new leads, jobs, labor logs, and material entries are added.
-* **Single-Source-of-Truth Entry:** Maintain material costs in `Material_DB`, hourly rates in `Labor_Rates`, and business rules in `Settings`. Always reference the unified `Job_ID` consistently and never overwrite formula-driven output columns.
-* **Recommended Review Cadence:**
-
-| Frequency | Primary Review | Recommended Focus |
+| Frequency | Primary Review | Focus |
 |---|---|---|
-| **Daily** | `Schedule` + execution logs | Overdue tasks, missing labor/material entries |
-| **Weekly** | `Lead_Tracker` + `Profit_Dashboard` | Pipeline aging, active projects, emerging cost overruns |
-| **Per Project** | `Job_Cost_Engine` | Estimated vs. actual cost and margin variance |
-| **Monthly** | `Profit_Dashboard` + `Customer_History` | Overall profitability and true client contribution |
-| **Quarterly** | `Settings` + master data | Refresh labor rates, material costs, overhead, target margin, and warning thresholds |
-
-### Known Limitations
-
-* **Excel Version:** Requires **Microsoft 365 / Excel 2021+** for dynamic-array functions (`MAP`, `LAMBDA`, `XLOOKUP`). Older desktop versions may not support all dynamic formulas.
-* **Calculation Mode:** Keep Excel set to **Automatic Calculation** so changes in `Settings` and source logs propagate immediately.
-* **Dynamic-Array Spill Space:** Keep calculated output columns clear to avoid `#SPILL!` errors.
-* **Scope:** Intentionally lightweight—not a replacement for tax accounting software, payroll processing, enterprise procurement, or multi-user field-service ERP platforms.
+| **Daily** | `Schedule` + execution logs | Overdue tasks, missing labor or material entries |
+| **Weekly** | `Lead_Tracker` + `Profit_Dashboard` | Pipeline aging, active projects, emerging variances |
+| **Per Project** | `Job_Cost_Engine` | Estimated vs. actual cost and margin |
+| **Monthly** | `Profit_Dashboard` + `Customer_History` | Overall profitability and client contribution |
+| **Quarterly** | `Settings` + master data | Refresh labor rates, material costs, overhead, and thresholds |
 
 </details>
 
@@ -784,69 +513,67 @@ Classifies customers by cumulative profit contribution and average margin rather
 
 ## Other Decision Toolkits in the Theseus Workshop Series
 
-Need ready-to-use Excel systems for other high-stakes business decisions? Explore our actively maintained collection across construction, cash flow, supply chain, manufacturing, e-commerce, and multi-entity compliance:
+A collection of lightweight, structured Excel tools for everyday operational and financial decisions:
 
 ### Construction, Real Estate & Project Feasibility
-* **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will this construction project hit its target margin once site logistics, waste factors, and trade rate changes are accounted for? — Separate physical building quantities from volatile trade rates and site preliminaries across tender budgets and client quotations.
-* **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — At what maximum land acquisition price does this development project become bankable? — Screen land comparables, estimate construction costs, and calculate profit-on-cost thresholds.
-* **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does this real estate acquisition create equity value after renovation and operating assumptions? — Evaluate multifamily returns under renovation financing and operating scenarios.
-* **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — What is a property worth under different valuation methods? — Calculate property value across multiple methodologies with tax and CapEx modeling.
-* **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — What financing structure is supportable under different borrower and collateral scenarios? — Compare lending scenarios using risk-adjusted financing assumptions.
+* **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Separate physical building quantities from volatile trade rates and site preliminaries across tender budgets and client quotations.
+* **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Screen land comparables, estimate construction costs, and calculate profit-on-cost thresholds.
+* **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Evaluate multifamily acquisition returns under renovation financing and operating scenarios.
+* **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Calculate property value across multiple valuation methodologies with tax and CapEx modeling.
+* **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Compare lending scenarios using risk-adjusted borrower and collateral assumptions.
 
 ### Cash Flow, Financial Planning & Compliance Allocation
-* **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight? — Forecast future liquidity under changing operational and financial assumptions.
-* **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Where is personal and business cash being mixed or misallocated? — Separate personal and business cash flows into independently tracked budget tracks.
-* **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — What will our financial statements look like under different operating and financing scenarios? — Forecast integrated financial statements linking revenue, expenses, working capital, and debt.
-* **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Can we make this week's hiring, marketing, and vendor commitments without running out of cash? — Track weekly cash burn pacing, MRR/ARR waterfalls, retention, and payroll variance.
-* **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Will our growth plan run out of cash before cohort monetization catches up? — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution.
-* **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Are shared costs allocated fairly across entities or are some assets overburdened? — Distribute supplier invoices across multiple legal entities and operating assets using configurable allocation rules.
-* **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — How much of each building's margin is real vs. corporate cost allocation? — Allocate shared expenses across operating units while reconciling back to company totals.
-* **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — What is each participant actually owed based on entry timing and current pool value? — Track investment pool ownership continuously using NAV-based unit accounting.
-* **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — What is actually owed today after years of transfers and accrued interest? — Reconcile long-term fund transfers and interest accruals into a current outstanding balance.
+* **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast future liquidity under changing operational and financial assumptions.
+* **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Separate personal and business cash flows into independently tracked budget tracks.
+* **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Forecast integrated financial statements linking revenue, expenses, working capital, and debt.
+* **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Track weekly cash burn pacing, MRR/ARR waterfalls, retention, and payroll variance.
+* **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution.
+* **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Distribute supplier invoices across multiple legal entities and operating assets using configurable allocation rules.
+* **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Allocate shared expenses across operating units while reconciling back to company totals.
+* **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Track investment pool ownership continuously using NAV-based unit accounting.
+* **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — Reconcile long-term fund transfers and interest accruals into a current outstanding balance.
 
 ### Supply Chain, Freight, Landed Cost & Cross-Border Trade
-* **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Which wholesale prices preserve margin once freight, duties, payment terms, and FX are fully costed? — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls.
-* **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — What is the true net margin on each SKU after actual landed costs and retailer deductions? — Reconcile PO estimates against actual freight, duty, FX, drayage, and retailer remittance deductions.
-* **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Which trade flows are actually profitable after currency effects? — Measure multi-currency trade profitability across cross-border operations.
-* **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Which freight bookings are profitable after all costs, fees, and FX conversion? — Reconcile booking-level revenue, COGS, bank fees, and container costs across mixed currencies.
-* **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Which containers and customers are profitable across customs and fleet operations? — Consolidate customs clearance and fleet execution into one container-level profitability view.
+* **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls.
+* **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconcile PO estimates against actual freight, duty, FX, drayage, and retailer remittance deductions.
+* **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measure multi-currency trade profitability across cross-border operations.
+* **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Reconcile booking-level revenue, COGS, bank fees, and container costs across mixed currencies.
+* **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Consolidate customs clearance and fleet execution into a single container-level profitability view.
 
 ### Lean Manufacturing, Pricing & Service Operations
-* **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Which products are truly profitable after all factory costs are allocated? — Allocate factory labor, utilities, overhead, and material costs to every SKU for true unit economics.
-* **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — What should we charge for a custom label order at each quantity tier? — Model substrate square-inch costs, setup charges, and quantity-tier breaks against competitor benchmarks.
-* **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Has enough meaningful information changed to justify a pricing adjustment? — Govern pricing recommendations through configurable guardrails that prevent revenue volatility.
-* **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Is the shop genuinely profitable after ingredient, labor, and operating costs? — Connect recipe costing, sales, inventory consumption, and OPEX into one profitability framework.
-* **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Which tour bookings generate net profit and positive cash flow after supplier costs and B2B collections? — Calculate per-booking tour job costs, gross margins, AR/AP settlement, and multi-currency cash flow.
+* **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Allocate factory labor, utilities, overhead, and material costs to every SKU for unit economics.
+* **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Model substrate square-inch costs, setup charges, and quantity-tier breaks against competitor benchmarks.
+* **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Govern pricing recommendations through configurable guardrails that prevent unnecessary volatility.
+* **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Connect recipe costing, sales, inventory consumption, and OPEX into a unified profitability framework.
+* **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Calculate per-booking tour job costs, gross margins, AR/AP settlement, and multi-currency cash flow.
 
 ### E-Commerce & Multi-Channel Profitability
-* **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Which orders are truly profitable after hidden fees, shipping, and commissions? — Reconstruct order-level profitability across multi-channel e-commerce operations.
-* **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Which operational commitments will create a cash crunch in the next 12 weeks? — Connect Shopify sales, bank transactions, ad spend, and inventory purchasing into one cash flow framework.
-* **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Is each Shopify storefront profitable after true SKU costs, shared OPEX, and bank charges? — Reconcile multi-store sales exports against COGS, allocated OPEX, and bank statements.
-* **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — What actually changed this period and which products or keywords drove it? — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive reviews.
+* **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconstruct order-level profitability across multi-channel e-commerce operations.
+* **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Connect Shopify sales, bank transactions, ad spend, and inventory purchasing into one cash flow framework.
+* **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconcile multi-store sales exports against COGS, allocated OPEX, and bank statements.
+* **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive reviews.
 
 ---
 
-## Questions, Ongoing Updates & Support
+## Questions, Free Google Sheets Requests & Ongoing Updates
 
-This workbook is an actively maintained flagship tool in the **Theseus Workshop** series. We continuously iterate on user feedback, workflow edge cases, and formula refinements so you always have a dependable tool for real-world decisions:
+This workbook is actively maintained as part of the **Theseus Workshop** collection.
 
-* **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-* **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+* **Request a free Google Sheets link (24h) or ask a usage question:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) *(include your email address and repository name `construction-job-costing-excel-template` for Google Sheets delivery)*
+* **Workflow ideas & suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 * **Product updates & fixes:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-* **Report a bug:** Use the **Report a bug** issue form in this repository. Include the workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+* **Report a bug:** Use the **Report a bug** issue form in this repository with the workbook version, affected sheet, expected vs. actual result, and reproducible steps.
 
 ## Privacy & Data Handling Notice
 
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
+When reporting bugs or asking calculation questions in public GitHub issues or discussions, please use synthetic or de-identified numbers only. Do not post client contact details, addresses, contract documents, live bids, employee timesheets, subcontractor rates, supplier invoices, or confidential project records.
 
-Do not post customer contact details, addresses, contract documents, live bids, employee timesheets, subcontractor rates, supplier invoices, or commercially sensitive project records. Use synthetic job IDs and fictitious costs.
+If you are requesting a free Google Sheets link in GitHub Discussions, please only share an email address you are comfortable posting publicly (or a secondary inbox).
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. When uncertain, test with synthetic data only.
 
 ## License
 
 This project is released under the **Apache License 2.0**.
 
-You are free to use, modify, reproduce, and distribute the work in accordance with the terms of the license.
-
-See the repository's `LICENSE` file for the complete license terms.
+You are free to use, modify, reproduce, and distribute the work in accordance with the license. See the repository's `LICENSE` file for the complete license terms.
