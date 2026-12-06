@@ -459,7 +459,6 @@ Theseus Workshop turns established business and operational logic into practical
 
 ## Follow Theseus Workshop
 
-Optional: follow the publisher beyond this product.
 
 - **Brand Journal:** [Learn the magic here](https://blog.theseusworkshop.com/)
 - **Email subscription:** [SUBSCRIBE to Our latest updates](https://theseusworkshop.com/subscribe)
