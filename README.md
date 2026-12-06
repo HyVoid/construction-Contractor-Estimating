@@ -18,7 +18,7 @@ This project is shared to make practical, industry-standard job costing logic ac
 
 1. **Free Online Web Calculator (No Signup):**  
    Test the core estimating, overhead, and margin math directly in your browser:  
-   [Open the Interactive Contractor Estimating & Job Costing Web App](https://hyvoid.github.io/construction-job-costing-excel-template/)
+   [Open the Interactive Contractor Estimating & Job Costing Web App](https://hyvoid.github.io/construction-Contractor-Estimating/)
 2. **Offline Microsoft Excel Workbook & Optional Modules (Store):**  
    If you prefer an immediate download of the unlocked offline Excel file (`.xlsx`)—or would like to include the optional workflow modules listed below—you are welcome to pick it up directly from our store:  
    [Visit Theseus Workshop Store (Instant Download · Actively Maintained · 30-Day Refund Policy)](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)
@@ -172,7 +172,7 @@ This workbook is deliberately built as a **lightweight operational and decision-
 
 Our aim is straightforward: take proven operational frameworks that normally require specialized training or expensive enterprise software, and turn them into concise, restrained tools that everyday operators can actually use in their daily work.
 
-* 🌐 **Try the Free Web Calculator:** [Launch Interactive Construction Job Costing Web App](https://hyvoid.github.io/construction-job-costing-excel-template/)
+* 🌐 **Try the Free Web Calculator:** [Launch Interactive Construction Job Costing Web App](https://hyvoid.github.io/construction-Contractor-Estimating/)
 * 📥 **Offline Excel & Optional Modules:** [Visit the Theseus Workshop Product Page](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)
 * 💬 **Request Free Google Sheets Link (24h):** Leave your email and repository name (`construction-job-costing-excel-template`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 * 🏛️ **Browse All Tools:** [TheseusWorkshop.com](https://www.theseusworkshop.com)
