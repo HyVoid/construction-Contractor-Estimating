@@ -436,10 +436,9 @@ Theseus Workshop turns established business and operational logic into practical
 Optional: follow the publisher beyond this product.
 
 <!-- Add only channels that are active and maintained, and remove unused lines before publishing. -->
-- **Brand Journal:** [BRAND_JOURNAL_URL]
-- **Email subscription:** [EMAIL_SUBSCRIPTION_URL]
-- **RSS:** [RSS_FEED_URL]
-- **Public channels:** [SOCIAL_CHANNEL_URLS]
+- **Brand Journal:** [BRAND_JOURNAL_URL](https://blog.theseusworkshop.com/)
+- **Email subscription:** [SUBSCRIBE to Our latest updates](https://theseusworkshop.com/subscribe)
+- **Our store:** [SOCIAL_CHANNEL_URLS](https://theseusworkshop.com/)
 
 ---
 
