@@ -11,42 +11,40 @@ An **offline Excel construction job costing, contractor estimating, and project 
 
 Everything connects through one **`Job_ID`** (and one `Quote_ID` on the sales side) with **no VBA or macros**. The shared core system links the everyday project lifecycle in a single file: **sales leads -> standardized quotes -> approved budget baseline -> field labor and materials -> estimate-vs-actual variance and cost forecast -> profit to date -> customer history**.
 
-This repository is the canonical hub for both editions of the same estimating-to-cash system: a **Free Core Edition (12 sheets)** that stands on its own for estimating and job-level profit tracking, and a **Complete Edition (17 sheets + `Sample_Data_Pack.xlsx`)** that extends the exact same `Job_ID` / `Quote_ID` data model with five commercial and cash-flow modules.
+This repository is the canonical hub for both editions of the same estimating-to-cash system: a **Free Core Edition (12 sheets)** that stands on its own for estimating and job-level profit tracking, and a **Complete Edition (17 sheets + `Sample_Data_Pack.xlsx`)** that extends the exact same `Job_ID` / `Quote_ID` engine with five commercial and cash-flow modules.
 
 ---
 
 ## Available Editions & Access Options
 
-Both editions solve the same underlying contracting problem using the same core price book, overhead allocation method, earned-revenue progress model, and `Job_ID` architecture. Choose the **Free Core Edition** for estimating, budget-vs-actual tracking, and job profitability, or the **Complete Edition** when you also need client-ready PDF quotes, change orders, subcontractor/equipment costs, progress billing, and pre-bid discount stress testing.
+### Browser Trial vs. Free Core vs. Complete Edition at a Glance
 
-### Excel Edition Comparison
+Both Excel editions share the exact same 12-sheet core price book, overhead allocation model, earned-revenue engine (`Job_Cost_Engine`), and dashboards. The **Complete Edition** adds five integrated commercial and cash-flow modules plus the bundled `Sample_Data_Pack.xlsx` without altering the core logic.
 
-| Edition | Intended User | Included Capabilities & Deliverables | Exclusions / Limits | Access & Commercial Terms |
-| :--- | :--- | :--- | :--- | :--- |
-| **Free Core Edition** *(12 sheets)* | Contractors and trade operators who need standardized quoting, job cost tracking, and margin visibility | Offline `.xlsx` workbook with lead pipeline (`Lead_Tracker`), margin-based quoting (`Quote_Builder`), locked budget baselines (`Approved_Jobs`), milestone schedules (`Schedule`), actual labor & material logs, variance & cost-at-completion forecasting (`Job_Cost_Engine`), executive & estimator views (`Profit_Dashboard`), and customer profit tiers (`Customer_History`) | Excludes client-facing quote PDF, change order revisions, subcontractor/equipment/permit logs, progress billing/receivables, pricing stress testing, and `Sample_Data_Pack.xlsx`; tracks profit rather than cash collections | **Free** — Welcome to get the offline `.xlsx` directly from the [Theseus Workshop Store](https://www.theseusworkshop.com) (free checkout). If store checkout is inconvenient, leave your email address and repository name (`construction-job-costing-excel-template`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to receive a free Google Sheets link within 24 hours. |
-| **Complete Edition** *(17 sheets + sample pack)* | General contractors, remodelers, and project managers who also manage client quotes, scope changes, subs/rentals, and milestone collections | **Everything in Free Core**, plus 5 integrated modules (`Client_Quote_PDF`, `Change_Order_Log`, `Sub_Equip_Log`, `Progress_Billing`, `Pricing_Stress_Test`) rolled directly into `Job_Cost_Engine` and `Profit_Dashboard`, **plus the bundled `Sample_Data_Pack.xlsx`** for testing every alert rule | Single tax rate and single currency per workbook; lightweight operations tool, not a full accounting ledger, payroll system, or multi-user ERP | **One-time purchase** via [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability) (instant download of the workbook and `Sample_Data_Pack.xlsx`, actively maintained, 30-day refund policy) |
+| Capability / Component | Browser Trial Demo | Free Core (`.xlsx`) | Complete Edition (`.xlsx` + `Sample_Data_Pack.xlsx`) |
+|---|:---:|:---:|:---:|
+| **Best For** | Testing reverse-margin & overhead math in 2 minutes | Standardizing quotes, tracking job costs & spotting overruns on real jobs | Full estimating-to-cash control: client quotes, change orders, sub bills & collections |
+| **Offline Bid & Margin Privacy** | Runs in browser (no signup) | **100% Offline** on your PC | **100% Offline** on your PC |
+| **Save & Reuse Unlimited Projects** | Session-only sandbox | Unlimited local copies | Unlimited local copies |
+| **Core 12 Sheets** (`Settings`, `Material_DB`, `Labor_Rates`, `Lead_Tracker`, `Quote_Builder`, `Approved_Jobs`, `Schedule`, `Labor_Log`, `Material_Usage`, `Job_Cost_Engine`, `Profit_Dashboard`, `Customer_History`) | Simplified web pricing logic | Included | Included |
+| **Reverse Gross-Margin Quoting, Overhead Allocation & Override Checks (`BELOW COST` / `BELOW TARGET`)** | Simplified demo | Included | Included |
+| **Multi-Row Quotes per `Quote_ID`, Locked Budget Baselines (`Locked_Est_Cost`) & Optional Actual Rates** | — | Included | Included |
+| **Progress-Based Earned Revenue, Forecast Cost at Completion (`FORECAST OVERRUN`) & Data/Link Checks** | — | Included | Included *(+ billing checks)* |
+| **Executive `Profit_Dashboard`, Estimator Win Rates & Customer Profit Tiers (`Customer_History`)** | — | Included | Included *(+ cash, AR & AP KPIs)* |
+| **Print-Ready A4 Client Quotation Hiding Internal Costs & Margin (`Client_Quote_PDF`)** | — | — | **Included** |
+| **Change Order Log with Untouched Original vs. Revised Contract & Budget (`Change_Order_Log`)** | — | — | **Included** |
+| **Subcontractor, Equipment Rental, Permit & Disposal Costs + Unpaid Vendor Bills (`Sub_Equip_Log`)** | — | — | **Included** |
+| **Deposits, Milestone Draws, Overdue Receivables & Uncollected Cash Tracking (`Progress_Billing`)** | — | — | **Included** |
+| **Pre-Bid Discount & Cost-Shock Stress Test with Walk-Away Price (`Pricing_Stress_Test`)** | — | — | **Included** |
+| **Bundled `Sample_Data_Pack.xlsx`** (paste-ready alert & showcase scenarios) | — | — | **Bundled** |
+| **License** | Apache 2.0 | Apache 2.0 | Commercial (Complete Edition & `Sample_Data_Pack.xlsx`) |
 
-### What the 5 Complete Edition Modules Add
+### Access Options, Browser Trial & System Requirements
 
-| Module Sheet | Business Question It Answers | Connects To |
-| :--- | :--- | :--- |
-| `Client_Quote_PDF` | *"Can I send a clean A4 client quotation that hides my internal costs, overhead, and margin?"* | `Quote_Builder`, `Lead_Tracker`, `Settings` |
-| `Change_Order_Log` | *"Did that 'while you're here' extra work get priced, approved, and reflected in revised contract and budget totals without erasing the original baseline?"* | `Approved_Jobs`, `Job_Cost_Engine` |
-| `Sub_Equip_Log` | *"Where do subcontractor invoices, equipment rentals, permits, and disposal fees go—and which vendor bills are still unpaid?"* | `Job_Cost_Engine`, `Settings` |
-| `Progress_Billing` | *"Profit looks fine on paper, but are deposits, milestone draws, and overdue balances actually coming in?"* | `Job_Cost_Engine`, `Profit_Dashboard` |
-| `Pricing_Stress_Test` | *"If the client demands 10% off while materials or labor overrun, where is my break-even point and when should I walk away?"* | `Quote_Builder`, `Settings` |
-
-### Try the Workflow (Browser Trial Experience)
-
-> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/construction-Contractor-Estimating/) — Explore a representative estimating, overhead allocation, and gross-margin pricing workflow in your browser (no signup required). This interactive demo illustrates how the product approaches contractor pricing and job-costing logic; it is a **limited trial experience** and does **not** include the full multi-sheet Excel analysis environment, reusable price books, job logs, forecasting engine, dashboards, or Complete Edition modules.
->
-> **Use the full Excel workbook:** Choose the **Free Core Edition** or **Complete Edition** above for the complete multi-job estimating, cost tracking, forecasting, and billing workbook.
-
-### Delivery Channels & System Requirements
-
-- **Offline Excel `.xlsx` (Full Workbook):** Both the **Free Core Edition** (free checkout in the [Theseus Workshop Store](https://www.theseusworkshop.com)) and the **Complete Edition** (one-time purchase on the [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability), bundled with `Sample_Data_Pack.xlsx`) are delivered as offline `.xlsx` files. They use modern dynamic-array functions (`MAP`, `LAMBDA`, `XLOOKUP`, `UNIQUE`, `FILTER`, plus `AGGREGATE` in the Complete Edition) and require **Microsoft 365 or Excel 2021+** with **Automatic Calculation** enabled. Excel for the web and older Excel versions are not supported targets. Open the file in desktop Excel rather than a file previewer so formulas recalculate properly.
-- **Google Sheets Copy (Alternative Free Core Access):** You are welcome to obtain the Free Core Edition directly through the store; if store checkout is inconvenient—or if you prefer Google Sheets—leave your **email address** and repository name (`construction-job-costing-excel-template`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and a free **Google Sheets link** will be sent within 24 hours. Because Google Sheets handles dynamic-array formulas differently, this copy is an adapted Free Core version rather than a raw preview of the `.xlsx`.
-- **Product Boundary:** Both editions are lightweight operations and decision-support workbooks, not bookkeeping ledgers, payroll systems, tax-filing tools, or enterprise ERPs (see *Scope and Boundaries*).
+- **Try the workflow (Browser Trial Demo):** [Open the interactive browser trial](https://hyvoid.github.io/construction-Contractor-Estimating/) — Explore a representative estimating, overhead allocation, and gross-margin pricing flow in your browser (no signup required). This interactive demo illustrates the pricing logic only; it is a **limited trial experience** and does **not** replace the multi-sheet Excel workbook, reusable price books, field cost logs, forecasting engine, dashboards, or Complete Edition modules.
+- **Free Core Edition (12 sheets — Free):** Welcome to download the offline `.xlsx` directly via free checkout in the [Theseus Workshop Store](https://www.theseusworkshop.com). If store checkout is inconvenient—or if you prefer Google Sheets—leave your **email address** and repository name (`construction-job-costing-excel-template`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to receive a free adapted **Google Sheets link** within 24 hours.
+- **Complete Edition (17 sheets + `Sample_Data_Pack.xlsx` — One-time purchase):** Available on the [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability) (instant download of the workbook and `Sample_Data_Pack.xlsx`, actively maintained, 30-day refund policy).
+- **Excel Requirements & Scope:** Both `.xlsx` editions use modern dynamic-array functions (`MAP`, `LAMBDA`, `XLOOKUP`, `UNIQUE`, `FILTER`, plus `AGGREGATE` in the Complete Edition) and require **Microsoft 365 or Excel 2021+** with **Automatic Calculation** enabled. Excel for the web and older Excel versions are not supported targets; open the file in desktop Excel rather than a file previewer so formulas recalculate properly. Both editions are lightweight operations and decision-support workbooks, not bookkeeping ledgers, payroll systems, or enterprise ERPs (see *Scope and Boundaries*).
 
 ---
 
@@ -87,39 +85,43 @@ Both editions solve the same underlying contracting problem using the same core 
 
 ---
 
-## The Business Logic & Methodology
+## The Industry Law Behind Contractor Profitability (And the Blind Spots That Erode It)
 
-Margin erosion and cash strain in small contracting businesses rarely come from poor craftsmanship on site. They usually come from disconnected quotes, timesheets, receipts, verbal scope changes, and unpaid progress draws. This system addresses **five core blind spots** across all editions, plus **three additional commercial and cash blind spots** in the Complete Edition.
+If you have ever stayed booked solid for months, finished jobs that looked profitable on paper — and still wondered why cash felt tight when payroll and supplier bills hit — you have already run into the first law of construction job costing:
 
-### Core Methodology (All Editions)
+> **Contracting profit is won or lost in the gap between your estimate, field progress, scope changes, and collected cash — never on top-line contract revenue alone.**
 
-#### 1. Markup is not gross margin
-A **20% markup** on cost produces a **16.67% gross margin**, not 20%. With 15% overhead, a 20% markup leaves only **1.67%** before a single field delay occurs. `Quote_Builder` uses reverse gross-margin pricing—`Total Estimated Cost / (1 - Target Margin)`—and applies sales tax afterward.
+Whether you are a solo trade contractor pricing residential remodels, a general contractor coordinating crews and subcontractors, or a project manager stepping up to larger multi-phase jobs, hand-built spreadsheets routinely leak margin because of **five core estimating-and-costing blind spots** — plus **three commercial and cash-flow traps** that appear as jobs grow:
 
-#### 2. Overhead belongs inside every job
-Pricing only on direct materials and field wages leaves fuel, insurance, tools, software, and office administration unrecovered. Both estimates (`Quote_Builder`) and actuals (`Job_Cost_Engine`) apply the same overhead rate from `Settings`. Overhead here is an **allocation** (a percentage of direct cost), not a ledger measurement of actual overhead bills; `Contribution_Profit` (before overhead) is also reported for comparison.
+### 5 Core Blind Spots (Solved in All Editions)
 
-#### 3. Spend vs. budget misleads without job progress
-A job that has spent 70% of its budget at 50% completion still looks "under budget" on a simple variance report until the money runs out. The engine calculates job **progress** from `Schedule`, recognizes **earned revenue** proportionally, and computes a **forecast cost at completion** (`Actual Total Cost / Progress %`) so cost trends trigger warnings early.
+#### 1. The "Markup vs. Margin" Blind Spot (Why a 20% Markup Leaves Almost Nothing)
+Adding a **20% markup** to your cost does not deliver a 20% profit margin — it delivers **16.67%**. Once **15% overhead** is accounted for, only **1.67%** remains before a single material spike or rain delay hits. `Quote_Builder` eliminates this trap by pricing through reverse gross-margin math — `Total Estimated Cost / (1 - Target Margin)` — and adding sales tax only afterward.
 
-#### 4. A moving baseline is not a baseline
-If historical estimates recalculate dynamically whenever you update today's material prices or crew wages, you lose visibility into whether a job was originally bid well. `Approved_Jobs` supports an optional **locked estimate** (`Locked_Est_Cost`) and flags when a live quote drifts away from the signed baseline.
+#### 2. The "Unallocated Overhead" Blind Spot (Pricing Direct Costs While Bleeding Indirects)
+Estimating solely on direct materials and field hours leaves fuel, insurance, tools, estimating software, and office admin unrecovered. Both estimates (`Quote_Builder`) and actuals (`Job_Cost_Engine`) apply the same overhead allocation rate from `Settings` so every job carries its fair share of running the business (while `Contribution_Profit` remains visible to inspect profit before overhead).
 
-#### 5. Rank repeat customers by profit, not revenue
-A **$100,000** client at a **4%** margin (`$4,000` profit) ties up far more crew capacity than a **$25,000** client at a **25%** margin (`$6,250` profit). `Customer_History` classifies clients using profit-to-date and margin thresholds that you configure.
+#### 3. The "Blind Spend vs. Budget" Blind Spot (Why 70% Spent Looks Safe Until It's Too Late)
+Comparing raw spend against total budget hides trouble until the money is already gone. A job that has used **70% of its budget** when work is only **50% complete** still looks "under budget" on a naive variance sheet. By pulling milestone progress from `Schedule`, the workbook calculates **earned revenue** and a **forecast cost at completion** (`Actual Total Cost / Progress %`), flagging `FORECAST OVERRUN` while there is still time to intervene.
 
-### Extended Methodology (Complete Edition Modules)
+#### 4. The "Drifting Baseline" Blind Spot (When Updating Prices Rewrites History)
+If historical job budgets stay tied to today's live price book, updating lumber costs or crew wages silently alters last season's "original estimate" — destroying your ability to audit estimating accuracy. `Approved_Jobs` lets you freeze each signed job with `Locked_Est_Cost` and flags whenever a live quote drifts from the approved baseline.
 
-#### 6. Unpriced scope creep silently destroys margin (`Change_Order_Log`)
-When contractors perform verbal "while you're here" extras without formal pricing—or overwrite the original contract figure—they lose track of both added profit and original estimating accuracy. `Change_Order_Log` preserves the original baseline and calculates **Revised Contract Revenue** and **Revised Budget** beside it, counting only **Approved** change orders.
+#### 5. The "Revenue-Rich, Profit-Poor Client" Blind Spot
+Not all repeat business deserves your crew's calendar. A **$100,000** client at a **4% margin** (`$4,000` profit) consumes far more field capacity and risk than a **$25,000** client at a **25% margin** (`$6,250` profit). `Customer_History` ranks clients by actual profit to date and margin using thresholds you configure.
 
-#### 7. Paper profit does not make payroll (`Progress_Billing` & `Sub_Equip_Log`)
-A job can be profitable on paper and still starve the business of cash if milestone invoices go out late or remain unpaid while vendor bills come due. The Complete Edition tracks billing draws against revised contract totals and separates **Total Uncollected Cash** (invoiced, unpaid) from **Overdue Receivables** and **Unpaid Vendor Bills**.
+### 3 Commercial & Cash-Flow Blind Spots *(Solved in Complete Edition)*
 
-#### 8. A discount costs far more than its headline percentage (`Pricing_Stress_Test`)
-A discount reduces revenue dollar-for-dollar while direct costs stay fixed. At a 25% margin (`$75` cost on a `$100` price), a 10% discount lowers the price to `$90` and cuts profit from `$25` to `$15`—a **40% loss of profit** before any material spike or labor overrun. `Pricing_Stress_Test` models combined discount and cost shocks to show the exact break-even price.
+#### 6. The "Verbal Extra" Scope-Creep Blind Spot (`Change_Order_Log`)
+Clients ask for *"one quick addition while you're here"*. Contractors either absorb the cost silently — or overwrite the original contract figure and lose track of whether the original bid was priced right. `Change_Order_Log` preserves the untouched original baseline and calculates **Revised Contract Revenue** and **Revised Budget** beside it, rolling up **Approved** change orders only.
 
-### Worked Examples
+#### 7. The "Paper Profit vs. Payroll Cash" Blind Spot (`Progress_Billing` & `Sub_Equip_Log`)
+A job can show healthy earned profit on paper and still starve your bank account if milestone draws are invoiced late or sit overdue while subcontractor and rental invoices come due. The Complete Edition tracks every deposit and progress draw against revised contract totals and surfaces **Total Uncollected Cash**, **Overdue Receivables**, and **Unpaid Vendor Bills** directly on `Profit_Dashboard`.
+
+#### 8. The "Hidden Cost of a 10% Discount" Blind Spot (`Pricing_Stress_Test`)
+A discount comes straight out of profit because direct costs do not shrink when you cut your price. At a **25% margin** (`$75` cost on a `$100` price), granting **10% off** drops the price to `$90` and slashes profit from `$25` to `$15` — a **40% profit wipeout** before a single hour of labor overruns. `Pricing_Stress_Test` combines discount requests with material inflation and labor-overrun risk to show your exact break-even and walk-away price.
+
+### Worked Examples: Seeing the Numbers in Action
 
 #### Example 1: Closeout Variance (All Editions)
 
@@ -178,6 +180,40 @@ Profit wiped out: **114.7%**. Break-even price: `$92,246` ex-tax (`$104,238` inc
 
 ---
 
+## Why "Understanding the Theory" Is Easy — But Building It Yourself Breaks
+
+Once you see those blind spots, the principle sounds deceptively simple: *"Just put my price book, quotes, timesheets, material receipts, and client invoices into one spreadsheet and subtract costs from revenue."*
+
+So why do so many contractors, estimators, and office managers spend weekends trying to build a connected job-costing sheet in Excel — only to end up with a fragile workbook they stop trusting mid-season?
+
+**Because reliable estimating-to-cash job costing requires 7 interacting factors to stay synchronized at the same time:**
+
+| Cross-Interacting Factor | What Goes Wrong in a DIY Spreadsheet | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **1. Multi-Line Quoting & Margin Math** | Hardcoding single-line bids or mixing up markup and gross margin breaks as soon as a quote spans multiple trades, materials, or negotiated price discounts. | `Quote_Builder` rolls multiple rows under one `Quote_ID`, calculates reverse gross-margin pricing before tax, and checks any custom `Price_Override_InclTax` against `BELOW COST` / `BELOW TARGET` rules. |
+| **2. Live Price Book vs. Frozen Baselines** | Linking budgets to a central rate table silently rewrites historical job estimates whenever lumber or labor prices change; duplicating files breaks cross-job reporting. | Keeps one central `Material_DB` and `Labor_Rates` for new bids while allowing per-job baseline freezing via `Locked_Est_Cost` in `Approved_Jobs` with automatic drift alerts. |
+| **3. Standard Estimates vs. Real Field Rates** | Forcing logs to use catalog prices hides supplier spikes and overtime rates; overwriting master prices corrupts every other active job. | `Labor_Log` and `Material_Usage` default to master rates automatically while providing optional `Actual_Hourly_Rate` and `Actual_Unit_Cost` columns per entry. |
+| **4. Progress-Adjusted Forecasts** | Simple `Actual - Budget` formulas only turn red *after* the budget is gone, hiding runaway burn rates on half-finished jobs. | `Job_Cost_Engine` pulls milestone `Completion_Pct` from `Schedule` to compute earned revenue, profit to date, and `Actual / Progress` forecast cost at completion (firing `FORECAST OVERRUN` once past `Min_Progress`). |
+| **5. Original Scope vs. Change Orders *(Complete)*** | Overwriting contract value with extras destroys original bid feedback; tracking extras in a separate file disconnects them from job margins and billing. | `Change_Order_Log` tracks `Pending / Approved / Rejected` extras separately, keeping the original baseline untouched while computing `Revised_Contract_Revenue` and `Revised_Budget` beside it. |
+| **6. Paper Profit vs. Sub Bills & Collections *(Complete)*** | Profit tabs rarely distinguish earned revenue from billed draws, collected cash, and unpaid subcontractor/rental bills — masking cash crunches on profitable jobs. | `Sub_Equip_Log` folds ex-tax vendor bills into job costs (with configurable overhead) and tracks **Unpaid Vendor Bills**, while `Progress_Billing` reconciles payments against revised contracts to flag `OVERDUE n days` and **Total Uncollected Cash**. |
+| **7. Broken IDs, Dirty Rows & Formula Drift** | One mistyped `Job_ID`, `Quote_ID`, or material code — or forgetting to drag formulas down on row 48 — quietly drops thousands of dollars from summary dashboards. | Dynamic-array formulas (`MAP`, `LAMBDA`, `XLOOKUP`, `FILTER`) auto-calculate new rows without dragging down, while `Link_Check`, `Quote_Check`, and `Data_Check` catch missing codes, missing schedules, costs on unstarted jobs, and uncollected closed jobs. |
+
+---
+
+## Everyday DIY Spreadsheets vs. This Workbook
+
+| Real-World Challenge | Hand-Built Spreadsheets | This Connected Workbook |
+| :--- | :--- | :--- |
+| **Protecting Bid Margin** | Markup mistaken for margin; discounts agreed to on gut feel without checking break-even. | **Reverse-Margin Quoting + Stress Testing:** Calculates target-margin bids automatically (`Quote_Builder`) and models discount + cost shocks before signing (`Pricing_Stress_Test` in Complete). |
+| **Catching Overruns Early** | Spend vs. budget looks "fine" until the job is 80% spent at 50% complete. | **Progress-Driven Early Warning:** Computes earned revenue and forecast cost at completion from `Schedule` milestones (`Job_Cost_Engine`). |
+| **Keeping Baselines Intact** | Editing material rates rewrites past budgets; change orders overwrite original contract values. | **Locked Baselines + Revised Tracking:** Freezes signed budgets (`Locked_Est_Cost`) and tracks approved extras beside the original baseline (`Change_Order_Log` in Complete). |
+| **Capturing True Job Costs** | Subcontractor bills, equipment rentals, permits, and actual material spikes get lost in separate folders. | **Unified `Job_ID` Cost Roll-Up:** Rolls actual labor, materials, overhead allocation *(plus subs, rentals, permits & disposal in Complete)* into one job P&L. |
+| **Turning Profit into Cash** | Profitable jobs stall cash flow because milestone draws go out late or sit overdue unnoticed. | **Integrated Billing & Payables *(Complete)*:** Tracks deposits, draws, overdue aging, **Total Uncollected Cash**, and **Unpaid Vendor Bills** on `Profit_Dashboard`. |
+| **Sending Clean Client Quotes** | Deleting hidden cost columns manually before printing risks leaking internal margins. | **One-Click Client Quotation *(Complete)*:** Prints a clean A4 PDF from the final quote price without exposing costs, overhead, or margin (`Client_Quote_PDF`). |
+| **Cost, Setup & Data Ownership** | Free, but takes weeks to build/debug — while enterprise construction ERPs cost **$200–$500/month** in vendor-hosted cloud lock-in. | **Offline & Transparent:** Free Core access (or one-time purchase for Complete Edition), pre-built with zero macros and 100% local `.xlsx` data ownership. |
+
+---
+
 ## Who Uses It and Where It Applies
 
 **Intended users:** General contractors and home builders, residential remodelers, HVAC / plumbing / electrical (MEP) trade contractors, roofing / siding / painting / drywall crews, landscaping and concrete businesses, handyman and solo owner-operators, plus estimators, field project managers, and office administrators handling bids and billing.
@@ -202,16 +238,6 @@ Profit wiped out: **114.7%**. Break-even price: `$92,246` ex-tax (`$104,238` inc
 | Bookkeeping ledger, bank reconciliation, payroll, tax filing | Not supported | Designed to work alongside your accounting and payroll software |
 | Real-time cloud collaboration for 20+ concurrent users | Not supported | Better served by a database or SaaS construction ERP |
 | Multi-currency or multi-tax-rate jobs within one file | Not supported | Single tax rate per workbook; the exchange-rate cell is reserved and unused |
-
-### Scattered DIY Spreadsheets vs. This Workbook vs. Enterprise ERP
-
-| Factor | Scattered DIY Spreadsheets | This Connected Workbook | Enterprise Construction ERP |
-| :--- | :--- | :--- | :--- |
-| **Cost** | Free, but high maintenance time | Free Core access; one-time purchase for Complete Edition | $200–$500/month subscription |
-| **Setup** | Build and debug formulas yourself | Pre-built structure; paste in your price book and rates | Weeks or months of onboarding |
-| **Data continuity** | Disconnected files, manual copying | Unified through one `Job_ID` / `Quote_ID` | Connected, with heavier interfaces |
-| **Cost & cash visibility** | Usually reconciled after closeout | Live variance, cost forecast *(+ collections in Complete)* | Live, typically requires dedicated admin staff |
-| **Data ownership** | Local files | Local offline `.xlsx` (or your own Google Sheet copy for Free Core) | Vendor-hosted cloud |
 
 ---
 
@@ -435,7 +461,6 @@ Theseus Workshop turns established business and operational logic into practical
 
 Optional: follow the publisher beyond this product.
 
-<!-- Add only channels that are active and maintained, and remove unused lines before publishing. -->
 - **Brand Journal:** [Learn our magic](https://blog.theseusworkshop.com/)
 - **Email subscription:** [SUBSCRIBE to Our latest updates](https://theseusworkshop.com/subscribe)
 - **Our store:** [Visit us for more tools and Free Cool things](https://theseusworkshop.com/)
