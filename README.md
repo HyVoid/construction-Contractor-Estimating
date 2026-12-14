@@ -449,7 +449,7 @@ Theseus Workshop turns established business and operational logic into practical
 
 ### Companion Tools
 
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software):** Separates physical building quantities from volatile trade rates and site preliminaries for tender budgets and client quotations.
+- **[UK-residential-construction-estimating](https://github.com/HyVoid/UK-residential-construction-estimating):** Separates physical building quantities from volatile trade rates and site preliminaries for tender budgets and client quotations.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast):** Forecasts forward-looking business liquidity, pairing naturally with job profit and collections tracking when planning weeks ahead.
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel):** Screens land comparables and construction costs against profit-on-cost thresholds before a project starts.
 - **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager):** Keeps personal and business cash flows in separate budget tracks, well suited to solo contractors and owner-operators.
