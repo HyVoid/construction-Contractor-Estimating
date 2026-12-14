@@ -431,7 +431,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) *(free users are welcome to claim the workbook directly in the store; if checkout is inconvenient, leave your email address and repository name `construction-job-costing-excel-template` here to receive a free Google Sheets link within 24 hours)*
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-job-costing-excel-template/issues/new/choose) *(please note your edition—Free Core or Complete—plus workbook version, affected sheet, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-Contractor-Estimating/issues/new/choose) *(please note your edition—Free Core or Complete—plus workbook version, affected sheet, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Share anonymized or sample numbers only. Do not post client names or contact details, job-site addresses, signed contracts, live bids, invoices or payment records, bank details, employee timesheets, subcontractor rates, or supplier invoices. If you request a Google Sheets link in public Discussions, use an email address you are comfortable posting publicly or a secondary inbox._
