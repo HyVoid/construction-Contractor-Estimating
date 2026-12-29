@@ -41,8 +41,8 @@ Both Excel editions share the exact same 12-sheet core price book, overhead allo
 
 ### Access Options, Browser Trial & System Requirements
 
-- **Try the workflow (Browser Trial Demo):** [Open the interactive browser trial](https://hyvoid.github.io/construction-Contractor-Estimating/) — Explore a representative estimating, overhead allocation, and gross-margin pricing flow in your browser (no signup required). This interactive demo illustrates the pricing logic only; it is a **limited trial experience** and does **not** replace the multi-sheet Excel workbook, reusable price books, field cost logs, forecasting engine, dashboards, or Complete Edition modules.
-- **Free Core Edition (12 sheets — Free):** Welcome to download the offline `.xlsx` directly via free checkout in the [Theseus Workshop Store](https://www.theseusworkshop.com). If store checkout is inconvenient—or if you prefer Google Sheets—leave your **email address** and repository name (`construction-Contractor-Estimating`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to receive a free adapted **Google Sheets link** within 24 hours.
+- **Try the workflow (Browser Trial Demo):** [Open the interactive browser trial](https://hyvoid.github.io/construction-Contractor-Estimating/). Explore a representative estimating, overhead allocation, and gross-margin pricing flow in your browser (no signup required). This interactive demo illustrates the pricing logic only; it is a **limited trial experience** and does **not** replace the multi-sheet Excel workbook, reusable price books, field cost logs, forecasting engine, dashboards, or Complete Edition modules.
+- **Free Core Edition (12 sheets — Free):** Welcome to download the offline `.xlsx` directly via free checkout in [the Workshop](https://theseusworkshop.com/). Prefer a Google Sheets copy? Leave your **email address** and repository name (`construction-Contractor-Estimating`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to receive a free adapted **Google Sheets link** within 24 hours.
 - **Complete Edition (17 sheets + `Sample_Data_Pack.xlsx` — One-time purchase):** Available on the [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability) (instant download of the workbook and `Sample_Data_Pack.xlsx`, actively maintained, 30-day refund policy).
 - **Excel Requirements & Scope:** Both `.xlsx` editions use modern dynamic-array functions (`MAP`, `LAMBDA`, `XLOOKUP`, `UNIQUE`, `FILTER`, plus `AGGREGATE` in the Complete Edition) and require **Microsoft 365 or Excel 2021+** with **Automatic Calculation** enabled. Excel for the web and older Excel versions are not supported targets; open the file in desktop Excel rather than a file previewer so formulas recalculate properly. Both editions are lightweight operations and decision-support workbooks, not bookkeeping ledgers, payroll systems, or enterprise ERPs (see *Scope and Boundaries*).
 
@@ -429,7 +429,7 @@ The [GitHub Pages trial experience](https://hyvoid.github.io/construction-Contra
 
 This product is maintained and improved through practical use and user feedback. Whether you use the Free Core Edition or the Complete Edition, you can ask questions, suggest improvements, report issues, or follow product updates through the links below.
 
-- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) *(free users are welcome to claim the workbook directly in the store; if checkout is inconvenient, leave your email address and repository name `construction-Contractor-Estimating` here to receive a free Google Sheets link within 24 hours)*
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) *(free users are welcome to claim the workbook directly in [the Workshop](https://theseusworkshop.com/). Prefer a Google Sheets copy? Leave your email address and repository name `construction-Contractor-Estimating` here to receive a free Google Sheets link within 24 hours)*
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-Contractor-Estimating/issues/new?template=bug-report.yml) *(please note your edition—Free Core or Complete—plus workbook version, affected sheet, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
@@ -440,12 +440,13 @@ _Privacy reminder: Share anonymized or sample numbers only. Do not post client n
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)
-- **Browse all toolkits (including Free Core):** [Theseus Workshop](https://www.theseusworkshop.com)
+- **Get this workbook (Free Core & Complete Edition):** [View Construction Contractor Estimating & Job Costing in the Workshop](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -457,16 +458,26 @@ Theseus Workshop turns established business and operational logic into practical
 
 ---
 
-## Follow Theseus Workshop
-
-
-- **Brand Journal:** [Learn the magic here](https://blog.theseusworkshop.com/)
-- **Email subscription:** [SUBSCRIBE to Our latest updates](https://theseusworkshop.com/subscribe)
-- **Our store:** [Visit us for more tools and Free Cool things](https://theseusworkshop.com/)
-
----
-
 ## License
 
 - **Free Core Edition workbook, interactive browser trial code, and repository documentation:** Released under the **Apache License 2.0** (see the repository's `LICENSE` file). You may use, modify, reproduce, and distribute these covered materials in accordance with the license.
 - **Complete Edition workbook (17 sheets) and bundled `Sample_Data_Pack.xlsx`:** Distributed as a commercial product through the [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability) under the commercial end-user license terms shown at purchase. These commercial files are not covered by the Apache License 2.0.
+
+---
+
+## Keep Thinking with Theseus Workshop
+
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
+
+1. **Put this method to work:** [View Construction Contractor Estimating & Job Costing in the Workshop](https://www.theseusworkshop.com/l/njmty?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=contractor-operations-profitability) to compare Free Core and Complete editions, inspect workbook previews, and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore Construction & Project Controls in the Journal](https://blog.theseusworkshop.com/solutions/construction-project-controls) for operational guides on scheduling rules, progress measurement, and construction cash curves.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
+
+---
+
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
